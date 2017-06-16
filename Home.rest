@@ -1,1 +1,126 @@
-Blank!
+========================================
+**Mesh Align Plus (Addon) v0.4.0 (WIP)**
+========================================
+
+Mesh Align Plus helps you move things around, precisely: arrange objects in your scene, align mesh parts to each other while you're modeling, and create complex custom transformations using measurements from your models.
+
+Users choose from a basic set of operations, pick reference points, and apply their custom transformations to a variety of targets. Flexible reference picking and a depth of customization enable sophisticated results.
+
+IMG
+IMG
+IMG
+
+A few things make Mesh Align Plus special. These features are listed below.
+
+-------------------------------------------------------------------------------------
+Ghosts in the Scene (Move stuff around based on other *possibly invisible* stuff)
+-------------------------------------------------------------------------------------
+
+When you pick reference points, you're telling the addon how to move something, based on something else. Sticking one flat surface against another, for instance, is done by picking surface locations for your first (source) surface, and your second (destination) surface.
+
+.. image:: http://i.imgur.com/TdWq6s6.gif
+**Pictured:** *The "Align Planes" operator is used to stick a flat surface from one object against a flat surface on another, separate object. 3 verts define the "first surface" or "source", and another 3 verts define the "second surface", or "destination".*
+
+But a reference feature doesn't HAVE to be a visible part. Imagine an invisible axis, for instance: you want your part to lie along some line, but there aren't any verts in that location. By using nearby geometry, you can pick start and end points to define your axis:
+
+.. image:: http://i.imgur.com/JOa7Fcd.gif
+[Italic] Pictured: The "Align Lines" operator is used to align a rod-shaped object precisely between a set of curved bars. The start and end points of the "destination" axis are set independently, in each case by averaging the location of two selected verts.
+
+So, you define *HOW* to move things with the addon by specifying *LOCATIONS* that are related to the way your part should move (three for a surface, two for a line, one for a point). It's often convenient to grab locations from REAL GEOMETRY, so there are some easy built-in ways to do that. But your reference features certainly DO NOT HAVE to be real vertices.
+
+Some examples of non-real locations you might want to grab are the 3D cursor, average vertex locations, and face normals. There are built in tools for grabbing coordinates from all of these (and you can compose each point of multi-point items like faces and lines out of any combination of these).
+
+THEN, you specify WHAT you want to move by hitting the right "Apply to" button. This brings us to our next point:
+
+-------------------------------
+Apply to whatever you want!
+-------------------------------
+
+Once you define reference points that tell the addon *HOW* your target part should move, you can then pick WHAT that movement gets APPLIED to. There are a few options:
+
+Apply to: Object
+IMG
+
+As you probably guessed, this moves the entire object based on your references.
+
+Apply to: Mesh Piece
+IMG
+
+This moves only the selected verts in edit-mode (typically used to move parts around while modeling).
+
+Apply to: Whole Mesh
+IMG
+
+This moves all verts (selected and unselected) in edit mode relative to the object origin. So your object seems to apparently move, but the object origin stays in the same place.
+
+It is important to note that the references you defined don't have to be related in any way to the thing you apply your operator to. You could easily grab an edge from one object, for instance, then apply an axis rotate around it to an entirely separate object (or mesh piece, etc.):
+
+IMG (SE rotating aronud an edge)
+
+Or, blah (another example):
+
+IMG
+
+Another important feature is multi-object editing, which lets you apply a single operator to multiple selected objects (note that if you use the "Auto Grab Source" feature in the Quick Tools, the source will be auto-grabbed from the *active* object's selected verts, which in blender has a yellow outline rather than an orange outline):
+
+IMG
+
+---------------------------
+Measure and calculate stuff
+---------------------------
+
+The ability to use measurements and calculate quantities is the last thing that makes Mesh Align Plus special. Just like the operators, calculations operate on *reference features*, and the same basic principles apply: you don't have to use real geometry, you can pull coordinates from multiple objects or invisible locations, etc.
+
+Let's say you want to measure an angle from one place, and match it to an unrelated feature somewhere else:
+
+IMG
+
+Or, let's say you want to BLAH:
+
+IMG
+
+So, measurements and calculations let you create (or maintain) relationships between objects and mesh features in your scenes. You generally pick one or two features, and ask questions about them or compare them to each other. You can use the results, which can be a number (how far away are these points from each other?), or a new reference feature (what is the normal of this plane? a new line reference!), in all of the operators.
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
