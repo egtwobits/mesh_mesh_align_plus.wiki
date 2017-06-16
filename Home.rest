@@ -24,7 +24,7 @@ When you pick reference points, you're telling the addon how to move something, 
 But a reference feature doesn't HAVE to be a visible part. Imagine an invisible axis, for instance: you want your part to lie along some line, but there aren't any verts in that location. By using nearby geometry, you can pick start and end points to define your axis:
 
 .. image:: http://i.imgur.com/JOa7Fcd.gif
-[Italic] Pictured: The "Align Lines" operator is used to align a rod-shaped object precisely between a set of curved bars. The start and end points of the "destination" axis are set independently, in each case by averaging the location of two selected verts.
+**Pictured:** *The "Align Lines" operator is used to align a rod-shaped object precisely between a set of curved bars. The start and end points of the "destination" axis are set independently, in each case by averaging the location of two selected verts.*
 
 So, you define *HOW* to move things with the addon by specifying *LOCATIONS* that are related to the way your part should move (three for a surface, two for a line, one for a point). It's often convenient to grab locations from REAL GEOMETRY, so there are some easy built-in ways to do that. But your reference features certainly DO NOT HAVE to be real vertices.
 
@@ -55,7 +55,7 @@ This moves all verts (selected and unselected) in edit mode relative to the obje
 
 It is important to note that the references you defined don't have to be related in any way to the thing you apply your operator to. You could easily grab an edge from one object, for instance, then apply an axis rotate around it to an entirely separate object (or mesh piece, etc.):
 
-IMG (SE rotating aronud an edge)
+.. image:: http://i.imgur.com/6XwYEv6.gif
 
 Or, blah (another example):
 
@@ -63,7 +63,7 @@ IMG
 
 Another important feature is multi-object editing, which lets you apply a single operator to multiple selected objects (note that if you use the "Auto Grab Source" feature in the Quick Tools, the source will be auto-grabbed from the *active* object's selected verts, which in blender has a yellow outline rather than an orange outline):
 
-IMG
+.. image:: http://i.imgur.com/I4J3VYj.gif
 
 ---------------------------
 Measure and calculate stuff
