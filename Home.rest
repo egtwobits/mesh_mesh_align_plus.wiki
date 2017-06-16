@@ -1,0 +1,737 @@
+==============================
+Mesh Align Plus (Addon) v0.4.0
+==============================
+
+Mesh Align Plus helps you move things around, precisely: arrange objects in your scene, align mesh parts to each other while you're modeling, and create complex custom transformations using measurements from your models.
+
+Users choose from a basic set of operations, pick reference points, and apply their custom transformations to a variety of targets. Flexible reference picking and a depth of customization enable sophisticated results.
+
+IMG
+IMG
+IMG
+
+A few things make Mesh Align Plus special. These features are listed below.
+
+-------------------------------------------------------------------------------------
+Ghosts in the Scene (Move stuff around based on other *possibly invisible* stuff)
+-------------------------------------------------------------------------------------
+
+When you pick reference points, you're telling the addon how to move something, based on something else. Sticking one flat surface against another, for instance, is done by picking surface locations for your first (source) surface, and your second (destination) surface.
+
+[http://i.imgur.com/TdWq6s6.gif]
+[Italic] Pictured: The "Align Planes" operator is used to stick a flat surface from one object against a flat surface on another, separate object. 3 verts define the "first surface" or "source", and another 3 verts define the "second surface", or "destination".
+
+But a reference feature doesn't HAVE to be a visible part. Imagine an invisible axis, for instance: you want your part to lie along some line, but there aren't any verts in that location. By using nearby geometry, you can pick start and end points to define your axis:
+
+IMG
+[Italic] Pictured: The "Align Lines" operator is used to align a rod-shaped object precisely between a set of curved bars. The start and end points of the "destination" axis are set independently, in each case by averaging the location of two selected verts.
+
+So, you define *HOW* to move things with the addon by specifying *LOCATIONS* that are related to the way your part should move (three for a surface, two for a line, one for a point). It's often convenient to grab locations from REAL GEOMETRY, so there are some easy built-in ways to do that. But your reference features certainly DO NOT HAVE to be real vertices.
+
+Some examples of non-real locations you might want to grab are the 3D cursor, average vertex locations, and face normals. There are built in tools for grabbing coordinates from all of these (and you can compose each point of multi-point items like faces and lines out of any combination of these).
+
+THEN, you specify WHAT you want to move by hitting the right "Apply to" button. This brings us to our next point:
+
+-------------------------------
+Apply to whatever you want!
+-------------------------------
+
+Once you define reference points that tell the addon *HOW* your target part should move, you can then pick WHAT that movement gets APPLIED to. There are a few options:
+
+Apply to: Object
+IMG
+
+As you probably guessed, this moves the entire object based on your references.
+
+Apply to: Mesh Piece
+IMG
+
+This moves only the selected verts in edit-mode (typically used to move parts around while modeling).
+
+Apply to: Whole Mesh
+IMG
+
+This moves all verts (selected and unselected) in edit mode relative to the object origin. So your object seems to apparently move, but the object origin stays in the same place.
+
+It is important to note that the references you defined don't have to be related in any way to the thing you apply your operator to. You could easily grab an edge from one object, for instance, then apply an axis rotate around it to an entirely separate object (or mesh piece, etc.):
+
+IMG (SE rotating aronud an edge)
+
+Or, blah (another example):
+
+IMG
+
+Another important feature is multi-object editing, which lets you apply a single operator to multiple selected objects (note that if you use the "Auto Grab Source" feature in the Quick Tools, the source will be auto-grabbed from the *active* object's selected verts, which in blender has a yellow outline rather than an orange outline):
+
+IMG
+
+---------------------------
+Measure and calculate stuff
+---------------------------
+
+The ability to use measurements and calculate quantities is the last thing that makes Mesh Align Plus special. Just like the operators, calculations operate on *reference features*, and the same basic principles apply: you don't have to use real geometry, you can pull coordinates from multiple objects or invisible locations, etc.
+
+Let's say you want to measure an angle from one place, and match it to an unrelated feature somewhere else:
+
+IMG
+
+Or, let's say you want to BLAH:
+
+IMG
+
+So, measurements and calculations let you create (or maintain) relationships between objects and mesh features in your scenes. You generally pick one or two features, and ask questions about them or compare them to each other. You can use the results, which can be a number (how far away are these points from each other?), or a new reference feature (what is the normal of this plane? a new line reference!), in all of the operators.
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+So, measurements and calculations let you create (or maintain) relationships between objects and mesh features in your scenes. You generally pick one or two features, and ask questions about them (how far away are these points from each other?) or compare them to each other (what is the rotational difference between these two lines?). You can use the results (which can be a number, like line length, or a whole new reference feature, like a line) in all of the operators.
+(which can be a number, like line length, or a new reference feature, such as a line that represents a plane's normal).
+
+
+
+
+
+
+
+
+
+It is often difficult to describe 
+
+
+
+
+
+
+(potentially weird, complicated or otherwise not-straightforward relationships)
+
+
+This is a key feature that allows you to create and maintain geometric and spatial *relationships* between parts and features in your models and scenes.
+
+
+
+
+
+This is a big part of being able to move things around based on other things...helps you make geometric relationships...helps you reason, intelligence of movement...
+
+Let's say you want to measure an angle from one place, then match
+
+
+
+By doing X, you can do Y. (advantages of using calcs, how they work etc.)
+
+
+
+
+
+
+
+
+
+
+
+Applying an operator to something, based on references that were grabbed from somewhere else:
+
+IMG
+
+It is important to note that the references you defined don't have to be related in any way to the thing you apply your operator to.
+
+
+
+
+
+
+Once you define reference points that tell the addon *HOW* your target part should move, you can then pick WHAT that movement gets APPLIED to. Typically, you either apply to an object, to a mesh piece (this only moves the selected vertices in edit mode), or to the whole mesh (this moves all verts, selected and unselected, in edit mode relative to the object origin).
+
+
+multi object editing
+
+
+
+All of this flexibility is offered to allow you to consistently achieve whatever motion you need to, on the kind of target you're interested in.
+
+
+
+
+You might move an object around in your scene (a chair that might sit on top of a table in a vacant bar scene, for instance), or you might align a segment of a machine part against a related surface in edit mode while you're modeling.
+
+
+
+
+[*] Measure and calculate stuff
+
+
+
+
+
+The first step in moving something with the addon, is telling *HOW* to move.
+
+
+
+The first step for using an operator is to pick reference points.
+
+
+
+
+IMG's (mesh piece apply, object apply)
+
+Which 
+
+
+
+
+So, you define *HOW* to move things in the addon by specifying *LOCATIONS*.
+
+
+
+
+
+
+
+
+
+
+When you're trying to stick one flat surface against another flat surface,
+
+
+
+
+
+
+
+
+
+
+To stick one flat surface against another, 
+
+
+
+
+
+
+
+
+
+
+
+You are describuing a way to move something, based on something else.
+
+
+
+
+
+
+
+(Move stuff around based on other *possibly invisible* stuff)
+
+
+[*] References can be whatever you want
+
+Reference features are like 3-dimensional guides that determine how your parts move. In the case of sticking one flat surface against another, it's easy to picture the references: the first surface is a *guide*, and so is the second.
+
+IMG
+[Italic] Pictured: The "Align Planes" operator is used to stick a flat surface from one object against a flat surface on another, separate object. 3 verts define the "first surface" or "source", and another 3 verts define the "second surface", or "destination".
+
+But a reference feature doesn't HAVE to be a visible part. Imagine an invisible axis, for instance: you want your part to lie along some line, but there aren't any verts in that location. By using nearby geometry, you can pick start and end points to define your axis:
+
+IMG
+[Italic] Pictured: The "Align Lines" operator is used to align a rod-shaped object precisely between a set of curved bars. The start and end points of the "destination" axis are set independently, in each case by averaging the location of two selected verts.
+
+
+
+
+
+
+
+
+
+
+NEXT: you can setup and grab from one, and them apply to another....
+
+
+
+
+
+
+
+
+So, that's all there is to it (and nothing more): When you stick one flat surface to another, you're really just taking a location (whatever set of coordinates you defined as your "source") and moving it so that it sits flat against a different location (whatever set of coordinates you defined as your "destination"). You're *describing* a kind of movement by picking your reference features.
+
+The 
+
+
+
+
+
+
+
+
+
+
+
+So, all of the addon's operators work solely on the reference coordinates you provide. When you stick X, you're really just taking a location (whatever set of coordinates you defined as your "source") and moving it so that it sits flat against a different location (whatever set of coordinates you defined as ).
+
+
+
+You are moving locations into each other, not actual parts. You are describing a movement, and not the actual stuff you're moving when you choose the references.
+
+
+All of the operators you can apply
+
+
+
+
+
+
+
+Put simply,
+
+
+The addon operates
+
+Operators move your parts around
+
+An operator uses locations to
+
+
+
+So, an axis is nothing more than two locations: a start point and an end point. When you apply an "Align Lines" operator, for instance, you are merely aligning the starting location on the first line to the starting location on the second line, and rotating so that the end point of the first line points in the same direction as the destination end point.
+
+
+
+
+
+
+
+
+
+
+
+So, the addon actually operates on *locations*, and not on real verts. The flexibility to define those locations is UP TO YOU.
+
+
+you are aligning *locations* to each other, not actual stuff.
+
+
+
+Reference features (like an axis) are just sets of coordinates: when you use the "Align Lines" operator, the addon aligns those coordinates to each other when you hit apply.
+
+
+when you use "Align Lines", the addon moves and rotates the
+
+
+
+
+: independently grabbable, editable
+
+
+Because you told the addon where the start and end points of your axis were, it has enough to perform the "Align Lines" operation: it doesn't know about 
+
+
+
+
+
+You aren't actually STICKING THE FACE TO THE OTHER FACE: you are moving your part so that the first reference you defined sticks against
+
+The addon sees the first axis as just a pair of start and end point coordinates. It makes no restrictions 
+
+
+
+
+
+The addon moves your part so that the "source" reference sits in line with the "destination" reference.
+
+
+
+
+
+
+
+
+The addon moves your parts around solely based on the references you define: 
+
+
+A line is just a start and end point
+
+
+
+
+You can also set references by using the 3d cursor, or by calculating line/plane intersection point
+
+
+
+
+
+positions based on relationships between 
+
+
+
+
+
+The addon looks at the references you set, and 
+The addon moves your parts around solely based on the references you define:
+
+
+
+
+
+
+
+
+Because the addon operates on the references you define, 
+
+You can also use
+
+
+
+
+
+So what matters is not X, but just the reference (the target is moved so that a reference at youtr location aligns with the specified destination ref)
+
+
+Two verts from opposite ends of the rod object define the start and end points of the first reference line, 
+
+
+Two distant verts at opposite ends of the rod object, together, define the first reference line. The second reference line is defined by 
+
+Two unconnected verts from the FIRST OBJECT define the first reference feature, and 
+
+
+
+The addon moves the target (the entire rod object) so that the first "guide line" (the source) sits in-line with the second "guide line" (the destination).
+
+
+
+[Italic] Pictured: The "Align Lines" operator aligns a source "line" (defined by tw) to a destination "line"
+As you can see, X doesn't have to be a literal ":lin" or edge
+As the GIF shows, the addon moves the target (the rod) so
+
+
+
+The first "guide" (or reference feature) is a line that we defined by grabbing 2 disconnected verts from the rod-shaped object. The second "reference feature" is a 
+
+
+
+
+
+
+
+
+
+
+"line" is defined by grabbing 2 verts from the rod-shaped object, 
+
+
+
+line for the ro
+
+
+
+
+
+
+
+Explainer?? ^ In the GIF above, we used lined up an object to a destination
+
+
+EXPLAIN THE WHOLE MODEL HERE.??
+
+
+
+
+
+
+
+Relative movements like this are a common and useful feature of
+
+
+relative movement
+relative transformation
+
+Take the "socket" shapes below. 
+By using nearby geometry
+
+
+Just grab the startr and endpoints....this doesn't mean anything to anyone?!!
+
+
+Because you casn grab the start and end points separately, a transformation like this is easy.
+
+
+
+
+
+
+
+
+But a reference point doesn't HAVE to be a visible part. Imagine an invisible axis, for instance: you have some objects arranged around a central line, but there aren't any verts there.
+But reference points don't HAVE to be things you can look at.
+
+
+But a reference point doesn't HAVE to be a visible part.
+
+
+
+
+don't have to be things you can look at.
+
+But guides can be ANYTHING. They don't have to be ONLY things you can look at. Take implied axis for excample..
+
+
+
+
+
+(you don't have to be able to look at something
+
+So just because something isn't 
+just because something
+
+Reference points are like a 3-dimensional guides (they guide your parts as you move them around). In the case of sticking one flat surface against another, the first surface is a GUIDE, and so is the second. X are easy, bedcause X are actually visible parts thjat you can look at.
+
+
+
+
+
+in case, it's easy to picture the reference points: the first surface is a GUIDE, and so is the second.
+
+
+
+
+
+It's easy when you can actually look at your reference points (when yout refs are visible)
+
+
+
+just because you can't see it, doesn't mean you can't use it as a guide.
+
+
+
+work with the UNSEEN
+
+
+
+
+[*] Reference points can be whatever you want [move in weird ways]
+
+Just because you can't see something, doesn't mean you can't rotate around it.
+
+
+Rotating around something
+
+
+Everyone understands the idea of sticking one flat surface against another, or rotating around an edge. When you can see th
+
+
+It's simple to rotate 
+
+
+When you want to rotate around a visible part (like an edge)
+
+IMG
+
+What makes MAP special is that, to rotate around an axis, you don't need any verts there
+
+
+
+
+
+When you want to rotate around something that isn't actually visible, though, it makes the process more tricky.
+
+
+
+
+
+
+
+
+
+
+
+
+Everyone understands the idea of sticking one flat surface against another, or rotating around an edge. When you can't see the thing you're trying to rotate around,
+Everyone understands the idea of sticking one flat surface against another, or rotating around an edge. Simple operations like these are quick and easy to perform:
+
+IMG
+
+What makes MAP special is that, to rotate around an axis, you don't need any verts there
+
+
+
+
+
+Operate on real geometry, or on things you can't even see
+you';re not limited only to stuff fyou can see
+
+[*] Movement centered design
+
+Everyone understands the idea of sticking one flat surface against another, or rotating around an edge. But how do you define an edge when there aren't any verts there?
+
+
+
+
+Operate on real geometry, or on things you can't even see
+
+
+Simple operations like these are quick and easy to perform:
+
+IMG, ALIGN PLANES ETC.
+
+We take these basic motions and let you apply them to whatever targets you want, based on whatever reference points you're interested in.
+
+
+
+
+
+
+operations and let you use them everywhere:
+
+
+We take these basic operations and let you use them everywhere: on objects to arrange them in your scene, or on mesh parts during the modeling process. The basic workflow is the same (pick what basic alignment/operation you want, define your reference points, and apply to the desired target).
+
+
+
+
+
+Simple operations, on a variety of targets
+Simple operations, on simple OR complex targets
+simple operations, powerful options
+[, on simple OR complex targets] [, on a variety of targets] [, that you can use everywhere] [, powerful options, configurability]
+From simple operations, complex results
+[1] Flexible reference points
+
+
+
+IMG, ALIGN PLANES
+
+We take these basic operations and let you use them everywhere: on objects to arrange them in your scene, or on mesh parts during the modeling process. The basic workflow is the same (pick what basic alignment/operation you want, define your reference points, and apply to the desired target).
+
+
+But how do you define an edge to rotate around when there aren't any verts there?
+
+
+simple are easy, but complex are too...
+Take APL, for inst. The idea is that you have "something flat" to stick against "something else flat".
+
+At the core of the addon are a set of simple operations: stick flat surfaces to each other, rotate parts around an axis, etc.
+
+
+
+Simple! You just
+
+But how do you define an edge to rotate around when there aren't any verts there?
+But how do you define a plane to align to when there aren't any verts there?
+what about when the edge isn't real?
+
+
+
+
+And there aren't any verts to grab use etc.
+When the 
+
+
+Everyone understands the idea of sticking one flat surface against another. Or lining up two edges. But what about when the 
+
+
+[nth] References can be whatever you want
+
+An axis (to rotate around), for instance, is just a pair of coordinates (start, and end). How you define those points is up to you, so the addon includes a lot of tools for easily grabbing coordinates from a bunch of different places. The goal is that if you can picture a refer
+
+IMG's
+-showcase grabbing from cursor to change endpoint, etc...
+-grab normal?
+
+^ As you CAN SEE, this enables really weird things: rotate around the 
+
+If you need to define an axis, for instance: it could be an existing edge. Or it can be a line running between a vert and the 3D cursor. Or the center of a ring + the middle of an edge. Grab the start and endpoints from multiple meshes. Or grab a face normal.
+
+An axis (to rotate around), for instance, is just a pair of coordinates (start, and end). How you define those points is up to you. Flexibility is an important focus, so the addon includes a lot of tools for easily grabbing coordinates from a bunch of different places:
+
+The goal is to give you the tools to define the axis you imagine in your head.
+
+
+[2] Operators only care about the references you define
+
+The addon doesn't care where your axis comes from, whether your axis is a part of the mesh you're moving, or if it comes from a different, unrelated object entirely. Once you define a reference feature, the addon operates as if it were there.
+
+This lets you move objects around relative to related or implied (or other imaginary) surfaces and features.
+
+IMG
+
+
+a few basic operations, massive flexibility in what you operate on....
+, in terms of arbitrary operands
+3D guides
+
+simple ops, in terms of arbitrary pieces of geometry
+
++Simple operations, described in arbitary terms
+
+You can think of an
+There are a hand full of basic operations: matching flat surfaces togtwehr
+
+
++Simple operations, on arbitrarily complex targets
+
+
++Simple operations, on complex targets
+
++Simple operations, on simple OR complex targets
+
+
+[3] Calculate quantities and move/modify references
+
+Sometimes, certain surfaces and features of your models are related in ways that are difficult to measure or work with directly.
+
+Mesh Align Plus has tools for measuring quantities, and 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
