@@ -18,7 +18,7 @@ Ghosts in the Scene (Move stuff around based on other *possibly invisible* stuff
 
 When you pick reference points, you're telling the addon how to move something, based on something else. Sticking one flat surface against another, for instance, is done by picking surface locations for your first (source) surface, and your second (destination) surface.
 
-.. image:: http://i.imgur.com/TdWq6s6.gif
+.. image:: http://i.imgur.com/hro9YEB.gif
 **Pictured:** *The "Align Planes" operator is used to stick a flat surface from one object against a flat surface on another, separate object. 3 verts define the "first surface" or "source", and another 3 verts define the "second surface", or "destination".*
 
 But a reference feature doesn't HAVE to be a visible part. Imagine an invisible axis, for instance: you want your part to lie along some line, but there aren't any verts in that location. By using nearby geometry, you can pick start and end points to define your axis:
@@ -73,7 +73,7 @@ The ability to use measurements and calculate quantities is the last thing that 
 
 Let's say you want to measure an angle from one place, and match it to an unrelated feature somewhere else:
 
-IMG
+.. image:: http://i.imgur.com/dtXq2aX.gif
 
 Or, let's say you want to BLAH:
 
