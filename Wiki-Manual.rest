@@ -6,7 +6,7 @@ Mesh Align Plus helps you move things around, precisely: arrange objects in your
 
 Users choose from a basic set of operations, pick reference points, and apply their custom transformations to a variety of targets. Flexible reference picking and a depth of customization enable sophisticated results.
 
-IMG
+.. image:: http://i.imgur.com/oDkfqNk.gif
 IMG
 IMG
 
@@ -58,7 +58,7 @@ This moves all verts (selected and unselected) in edit mode relative to the obje
 
 It is important to note that the references you defined don't have to be related in any way to the thing you apply your operator to. You could easily grab an edge from one object, for instance, then apply an axis rotate around it to an entirely separate object (or mesh piece, etc.):
 
-.. image:: http://i.imgur.com/6XwYEv6.gif
+.. image:: http://i.imgur.com/0zOztFW.gif
 
 Or, blah (another example):
 
