@@ -56,8 +56,7 @@ This moves all verts (selected and unselected) in edit mode relative to the obje
 
 .. image:: http://i.imgur.com/XhwfJ6z.gif
 
-
-It is important to note that the references you defined don't have to be related in any way to the thing you apply your operator to. You could easily grab an edge from one object, for instance, then apply an axis rotate around it to an entirely separate object (or mesh piece, etc.):
+It is important to note that the references you defined don't have to be related in any way to the thing you apply your operator to. You could easily grab a face normal from one object, for instance, then apply an axis rotate around it to an entirely separate object (or mesh piece, etc.):
 
 .. image:: http://i.imgur.com/0zOztFW.gif
 
