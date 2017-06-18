@@ -39,17 +39,17 @@ Apply to whatever you want!
 Once you define reference points that tell the addon *HOW* your target part should move, you can then pick WHAT that movement gets APPLIED to. There are a few options:
 
 Apply to: Object
-IMG
+.. image:: http://i.imgur.com/PEBtOHy.gif
 
 As you probably guessed, this moves the entire object based on your references.
 
 Apply to: Mesh Piece
-IMG
+.. image:: http://i.imgur.com/krfNDVw.gif
 
 This moves only the selected verts in edit-mode (typically used to move parts around while modeling).
 
 Apply to: Whole Mesh
-IMG
+.. image:: http://i.imgur.com/XhwfJ6z.gif
 
 This moves all verts (selected and unselected) in edit mode relative to the object origin. So your object seems to apparently move, but the object origin stays in the same place.
 
