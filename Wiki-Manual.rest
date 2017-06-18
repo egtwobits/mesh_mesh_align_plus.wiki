@@ -78,9 +78,9 @@ Let's say you want to measure an angle from one place, and match it to an unrela
 
 .. image:: http://i.imgur.com/dtXq2aX.gif
 
-Or, let's say you want to BLAH:
+Or, let's say you want a specific edge on your model to be a certain length (useful for matching feature sizes in architectural models, for instance):
 
-IMG
+.. image:: http://i.imgur.com/98C20uJ.gif
 
 So, measurements and calculations let you create (or maintain) relationships between objects and mesh features in your scenes. You generally pick one or two features, and ask questions about them or compare them to each other. You can use the results, which can be a number (how far away are these points from each other?), or a new reference feature (what is the normal of this plane? a new line reference!), in all of the operators.
 
