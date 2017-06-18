@@ -40,21 +40,22 @@ Once you define reference points that tell the addon *HOW* your target part shou
 
 Apply to: Object
 ================
-.. image:: http://i.imgur.com/PEBtOHy.gif
+As you probably guessed, this moves the entire object based on your references (pictured below):
 
-As you probably guessed, this moves the entire object based on your references.
+.. image:: http://i.imgur.com/PEBtOHy.gif
 
 Apply to: Mesh Piece
 ====================
-.. image:: http://i.imgur.com/krfNDVw.gif
+This moves only the selected verts in edit-mode (typically used to move parts around while modeling), pictured below:
 
-This moves only the selected verts in edit-mode (typically used to move parts around while modeling).
+.. image:: http://i.imgur.com/krfNDVw.gif
 
 Apply to: Whole Mesh
 ====================
+This moves all verts (selected and unselected) in edit mode relative to the object origin. So your object seems to apparently move, but the object origin stays in the same place (pictured below):
+
 .. image:: http://i.imgur.com/XhwfJ6z.gif
 
-This moves all verts (selected and unselected) in edit mode relative to the object origin. So your object seems to apparently move, but the object origin stays in the same place.
 
 It is important to note that the references you defined don't have to be related in any way to the thing you apply your operator to. You could easily grab an edge from one object, for instance, then apply an axis rotate around it to an entirely separate object (or mesh piece, etc.):
 
