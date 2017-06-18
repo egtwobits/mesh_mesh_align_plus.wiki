@@ -16,7 +16,7 @@ A few things make Mesh Align Plus special. These features are listed below.
 Ghosts in the Scene (Move stuff around based on other *possibly invisible* stuff)
 -------------------------------------------------------------------------------------
 
-When you pick reference points, you're telling the addon how to move something, based on something else. Sticking one flat surface against another, for instance, is done by picking surface locations for your first (source) surface, and your second (destination) surface.
+When you pick reference points, you're telling the addon how to move something, based on something else. Sticking one flat surface against another, for instance, is done by picking surface locations for your first surface (the source), and your second surface (the destination).
 
 .. image:: http://i.imgur.com/hro9YEB.gif
 **Pictured:** *The "Align Planes" operator is used to stick a flat surface from one object against a flat surface on another, separate object. 3 verts define the "first surface" or "source", and another 3 verts define the "second surface", or "destination".*
