@@ -1,0 +1,162 @@
+
+============================
+**Feature Reference Manual**
+============================
+
+-------------------------
+Available Transformations
+-------------------------
+
+Align Points
+============
+Matches the location of "Source Point" to a "Destination Point". Before/After:
+
+Transf align points before after.png
+
+
+Transformation Modifiers
+------------------------
+
+Set Length Equal to One:
+Move the source toward the destination by 1 unit (instead of the actual distance). This can be used in conjunction with the "Multiplier" option to move a specific numeric amount (check this and using a multiplier of 2.4 will move the source 2.4 units in the direction of the destination).
+Flip Direction: 
+Moves the source away from the the destination, rather than toward it.
+Multiplier: 
+Multiplies the length of the move. Can be used to double the move distance, for instance, or if used with the "Set Length Equal to One" option, to move a specific numeric amount (check "Set Length Equal to One" and use a multiplier of 2.4 to move the source 2.4 units in the direction of the destination).
+
+Align Lines
+===========
+Aligns a "Source Line" with a "Destination Line" so that the source points in the same direction as the destination, and the "Start" point of the source line is at the same location as the "Start" point of the destination line (making them collinear). Before/After:
+
+Transf align lines before after.png
+
+
+Transformation Modifiers
+
+Flip Direction:
+Flips the "Start" and "End" points of the "Source Line", so that when aligned, the source points in the opposite direction instead of the same direction as the destination.
+
+Align Planes
+============
+Moves and aligns a "Source Plane" so that it sits flat against a "Destination Plane" (making them coplanar). Before/After:
+
+Transf align planes before after.png
+
+
+Transformation Modifiers
+
+Flip Direction:
+Flips the direction of the "Source Plane" normal, so that when aligned, the source plane's normal points in the opposite direction instead of the same direction as the destination's normal.
+
+Directional Slide
+=================
+Moves a target in the direction of a supplied line. Before/After:
+
+Transf directional move before after.png
+
+
+Transformation Modifiers
+
+Set Length Equal to One:
+Move the target in the specified direction by 1 unit (instead of the supplied line's actual length). This can be used in conjunction with the "Multiplier" option to move a specific numeric amount (check this and using a multiplier of 2.4 will move the target 2.4 units in the direction of the supplied line).
+Flip Direction:
+Moves the target in the direction opposite the supplied line, rather than in the same direction as the supplied line.
+Multiplier:
+Multiplies the length of the move. Can be used to double the move distance, for instance, or if used with the "Set Length Equal to One" option, to move a specific numeric amount (check "Set Length Equal to One" and use a multiplier of 2.4 to move the target 2.4 units in the direction of the supplied line).
+
+Scale Match Edge
+================
+Scales a target so that the "Source Edge" length matches the "Destination Edge" length. Before/After:
+
+Transf scale match edge before after.png
+
+
+Axis Rotate
+===========
+Rotates a target around the supplied "Axis" line by the specified "Amount". The "Amount" is either degrees or radians, as specified by the user in Blender's Properties Editor > Scene Context > Units panel. Before/After:
+
+Transf axis rotate before after.png
+
+----------------------
+Available Calculations
+----------------------
+
+New Line from Point (Single Point)
+==================================
+Calculation Type: Single Item
+Input: Point
+Output: New Line item (shows in the Advanced Tools list)
+
+Useful for turning a Point into a Line from the origin. Creates a new Line item with the "Line Start" equal to the world origin (0, 0, 0), and the "Line End" equal to the Point's coordinates.
+
+
+Line Length (Single Line)
+=========================
+Calculation Type: Single Item
+Input: Line
+Output: Number (shows in the "Result" field)
+
+Gives the length of the highlighted Line item, shows up in the "Result" field.
+
+
+New Line from Origin (Single Line)
+==================================
+Calculation Type: Single Item
+Input: Line
+Output: New Line item (shows in the Advanced Tools list)
+
+Moves the current line from its original starting location to the world origin (direction and magnitude remain the same).
+
+
+Get Plane Normal (Normalized), (Single Plane)
+=============================================
+Calculation Type: Single Item
+Input: Plane
+Output: New Line item (shows in the Advanced Tools list)
+
+Calculates the normal of the current Plane item, with the resulting length set to 1 (normalized).
+
+
+Distance Between Points (Point + Point)
+=======================================
+Calculation Type: Multi-Item
+Input: Point + Point
+Output: Number (shows in the "Result" field)
+
+Gives the distance between the highlighted Point items, shows up in the "Result" field.
+
+
+New Line from Points (Point + Point)
+====================================
+Calculation Type: Multi-Item
+Input: Point + Point
+Output: New Line item (shows in the Advanced Tools list)
+
+Useful for creating a line from two points. Creates a new Line item, with the "Line Start" equal to the first target, and the "Line End" equal to the second target.
+
+
+New Line at Point (Point + Line)
+================================
+Calculation Type: Multi-Item
+Input: Point + Line
+Output: New Line item (shows in the Advanced Tools list)
+
+Useful for moving a line to a new location (shifting an axis of rotation, for instance). Creates a new Line item, with the "Line Start" equal to the Point location, but with the magnitude and direction equal to the Line item's.
+
+
+Add Lines (Line + Line)
+=======================
+Calculation Type: Multi-Item
+Input: Line + Line
+Output: New Line item (shows in the Advanced Tools list)
+
+Creates a new Line item by performing vector addition of the two Line item targets.
+
+
+Subtract Lines (Line + Line)
+============================
+Calculation Type: Multi-Item
+Input: Line + Line
+Output: New Line item (shows in the Advanced Tools list)
+
+Creates a new Line item by performing vector subtraction of the two Line item targets (first line minus second line).
