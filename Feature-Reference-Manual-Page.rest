@@ -1,3 +1,6 @@
+============================
+**Feature Reference Manual**
+============================
 
 -------------------------
 Available Transformations
