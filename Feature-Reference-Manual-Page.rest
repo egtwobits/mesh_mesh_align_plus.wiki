@@ -1,4 +1,6 @@
-Here you can find a (mostly) comprehensive reference specification for all Mesh Align Plus features.
+*(For a tutorial/guided walkthrough/quickstart, see the wiki Home page)*
+
+Below you will find a (mostly) comprehensive reference specification for all Mesh Align Plus features.
 
 -------------------------
 Available Transformations
