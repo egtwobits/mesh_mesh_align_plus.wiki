@@ -1,3 +1,5 @@
+Here you can find a (mostly) comprehensive reference specification for all Mesh Align Plus features 
+
 -------------------------
 Available Transformations
 -------------------------
