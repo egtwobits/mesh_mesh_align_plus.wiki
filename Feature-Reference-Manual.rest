@@ -10,7 +10,7 @@ Align Points
 ============
 Matches the location of "Source Point" to a "Destination Point". Before/After:
 
-Transf align points before after.png
+.. image:: http://i.imgur.com/hjJJVyb.gif
 
 
 Transformation Modifiers
@@ -32,7 +32,7 @@ Align Lines
 ===========
 Aligns a "Source Line" with a "Destination Line" so that the source points in the same direction as the destination, and the "Start" point of the source line is at the same location as the "Start" point of the destination line (making them collinear). Before/After:
 
-Transf align lines before after.png
+.. image:: http://i.imgur.com/VSkjGdN.gif
 
 
 Transformation Modifiers
@@ -45,7 +45,7 @@ Align Planes
 ============
 Moves and aligns a "Source Plane" so that it sits flat against a "Destination Plane" (making them coplanar). Before/After:
 
-Transf align planes before after.png
+.. image:: http://i.imgur.com/hro9YEB.gif
 
 Transformation Modifiers
 ------------------------
@@ -58,7 +58,7 @@ Directional Slide
 =================
 Moves a target in the direction of a supplied line. Before/After:
 
-Transf directional move before after.png
+.. image:: http://i.imgur.com/UKkVLap.gif
 
 
 Transformation Modifiers
@@ -86,7 +86,7 @@ Axis Rotate
 ===========
 Rotates a target around the supplied "Axis" line by the specified "Amount". The "Amount" is either degrees or radians, as specified by the user in Blender's Properties Editor > Scene Context > Units panel. Before/After:
 
-Transf axis rotate before after.png
+.. image:: http://i.imgur.com/qlUZwPC.gif
 
 ----------------------
 Available Calculations
