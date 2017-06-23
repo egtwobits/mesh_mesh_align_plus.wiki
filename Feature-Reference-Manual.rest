@@ -80,7 +80,7 @@ Scale Match Edge
 ================
 Scales a target so that the "Source Edge" length matches the "Destination Edge" length. Before/After:
 
-Transf scale match edge before after.png
+.. image:: http://i.imgur.com/5jrQ2uz.gif
 
 Axis Rotate
 ===========
