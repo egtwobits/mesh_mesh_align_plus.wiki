@@ -16,17 +16,17 @@ Matches the location of "Source Point" to a "Destination Point". Before/After:
 Transformation Modifiers
 ------------------------
 
-Set Length Equal to One:
-........................
-Move the source toward the destination by 1 unit (instead of the actual distance). This can be used in conjunction with the "Multiplier" option to move a specific numeric amount (check this and using a multiplier of 2.4 will move the source 2.4 units in the direction of the destination).
+    Set Length Equal to One:
+    ........................
+    Move the source toward the destination by 1 unit (instead of the actual distance). This can be used in conjunction with the "Multiplier" option to move a specific numeric amount (check this and using a multiplier of 2.4 will move the source 2.4 units in the direction of the destination).
 
-Flip Direction:
-...............
-Moves the source away from the the destination, rather than toward it.
+    Flip Direction:
+    ...............
+    Moves the source away from the the destination, rather than toward it.
 
-Multiplier:
-...........
-Multiplies the length of the move. Can be used to double the move distance, for instance, or if used with the "Set Length Equal to One" option, to move a specific numeric amount (check "Set Length Equal to One" and use a multiplier of 2.4 to move the source 2.4 units in the direction of the destination).
+    Multiplier:
+    ...........
+    Multiplies the length of the move. Can be used to double the move distance, for instance, or if used with the "Set Length Equal to One" option, to move a specific numeric amount (check "Set Length Equal to One" and use a multiplier of 2.4 to move the source 2.4 units in the direction of the destination).
 
 Align Lines
 ===========
