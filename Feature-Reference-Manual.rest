@@ -97,7 +97,7 @@ New Line from Point (Single Point)
 | Calculation Type: Single Item
 | Input: Point
 | Output: New Line item (shows in the Advanced Tools list)
-
+| 
 
 Useful for turning a Point into a Line from the origin. Creates a new Line item with the "Line Start" equal to the world origin (0, 0, 0), and the "Line End" equal to the Point's coordinates.
 
