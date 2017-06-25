@@ -105,7 +105,7 @@ Useful for turning a Point into a Line from the origin. Creates a new Line item 
 
 Line Length (Single Line)
 =========================
-Calculation Type: Single Item
+Calculation Type: Single Item|br|
 Input: Line
 Output: Number (shows in the "Result" field)
 
