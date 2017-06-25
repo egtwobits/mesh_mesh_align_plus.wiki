@@ -116,9 +116,8 @@ New Line from Origin (Single Line)
 ==================================
 | Calculation Type: Single Item
 | Input: Line
+| Output: New Line item (shows in the Advanced Tools list)
 | 
-
-Output: New Line item (shows in the Advanced Tools list)
 
 Moves the current line from its original starting location to the world origin (direction and magnitude remain the same).
 
