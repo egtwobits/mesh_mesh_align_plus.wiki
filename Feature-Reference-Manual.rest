@@ -155,6 +155,15 @@ Output: New Line item (shows in the Advanced Tools list)
 Useful for moving a line to a new location (shifting an axis of rotation, for instance). Creates a new Line item, with the "Line Start" equal to the Point location, but with the magnitude and direction equal to the Line item's.
 
 
+Angle of Lines (Line + Line)
+=========================
+Calculation Type: Multi-item
+Input: Line + Line
+Output: Number (shows in the "Result" field)
+
+Gives the angle between two lines.
+
+
 Add Lines (Line + Line)
 =======================
 Calculation Type: Multi-Item
