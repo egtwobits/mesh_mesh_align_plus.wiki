@@ -12,7 +12,7 @@ https://github.com/egtwobits/mesh-align-plus/releases
 Unreleased (and potentially less stable/buggy) Versions
 -------------------------------------------------------
 
-If you want to test the latest *unreleased* features, you can download one of these branches (using the green "Clone or download" button), unzip, and place the .py file in the location noted above (the addons directory):
+If you want to preview/test the latest *unreleased* features, you can download one of these branches (using the green "Clone or download" button), unzip, and place the .py file in the location noted above (the addons directory):
 
 "develop" branch (usually has an expansive set of the newest unreleased features):
 https://github.com/egtwobits/mesh-align-plus/tree/develop
