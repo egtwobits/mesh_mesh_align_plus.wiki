@@ -3,9 +3,10 @@
 Released Versions
 -----------------
 
-Right now, the addon is a single .py file. You need to put that file directly into your Blender/2.78/scripts/addons folder (ONLY the .py file!). The best way to get the latest release is to download it from the link at the bottom of the latest release post from here (under "Downloads"):
+Right now, the addon is a single .py file. You need to put that file directly into your Blender/2.78/scripts/addons folder (ONLY the .py file!). The best way to get the latest release is to download it from the "releases" page (under "Downloads"), at the bottom of the latest post:
 
 https://github.com/egtwobits/mesh-align-plus/releases
+
 
 -------------------------------------------------------
 Unreleased (and potentially less stable/buggy) Versions
