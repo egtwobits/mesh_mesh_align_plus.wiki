@@ -2,6 +2,80 @@
 
 Below you will find a (mostly) comprehensive reference specification for all Mesh Align Plus features.
 
+---------------
+Using Operators
+---------------
+
+The general process for using an operator is:
+
+- Pick an operator (are we aligning points? or rotating around an axis?)
+- Define references (which two points are we aligning? which edge are we rotating around?)
+- Apply to your target (could be an object, selected verts, or an entire mesh)
+
+The addon is designed to be flexible, so the exact steps will vary based on what you're trying to accomplish (and what operator you're using).
+
+General Options (for most or all operators)
+===========================================
+
+Auto Grab Source
+----------------
+
+Enabling this will grab your "source" from the selected vertices of the active object. This makes operators go faster and use less clicks (by eliminating the need to hit the "grab source" button). It only makes sense to use it in simple cases, though, where your "source" comes from real vertex locations on the active object (if your source comes from another object, don't use this).
+
+
+
+
+
+
+(but it doesn't make sense to use it if your "source" doesn't come from the active object).
+
+
+
+
+
+The best way to illustrate this is with a simple example. Let's stick a flat surface from one object against a flat surface on another object:
+
+IMG
+
+As shown in the gif above, we pick 3 vertices to define a "destination", another:
+
+- Pick an operator
+- Open the "Quick Align Planes" panel
+- Select your "destination" object [right mouse], and in edit mode [Tab, to toggle], select 3 vertices [shift + right mouse on each vertex]
+- Hit "Grab Destination"
+- Select your "source" object [right mouse], and in edit mode, select 3 vertices
+- Hit Apply to: "Object", with your source object selected
+
+
+
+
+
+
+
+In general, the basic steps for using any operator (once you decide which one to use) are:
+
+
+
+
+
+-Pick references
+-Apply to your target
+
+
+
+
+Grabbing Geometry
+
+
+
+Using modifiers
+
+
+
+
+
+
+
 -------------------------
 Available Transformations
 -------------------------
@@ -81,6 +155,16 @@ Scale Match Edge
 Scales a target so that the "Source Edge" length matches the "Destination Edge" length. Before/After:
 
 .. image:: http://i.imgur.com/5jrQ2uz.gif
+
+There is also an alternate "Numeric Input Mode" (pictured at the end of the GIF above), which scales a target line so that its length matches the specified number.
+
+Transformation Modifiers
+------------------------
+
+Target Length (Numeric Input Mode only)
+.......................................
+
+The target will match this length after the operator is applied.
 
 Axis Rotate
 ===========
