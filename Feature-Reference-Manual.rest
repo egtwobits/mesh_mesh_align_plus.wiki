@@ -14,6 +14,17 @@ The general process for using an operator is:
 
 The addon is designed to be flexible, so the exact steps will vary based on what you're trying to accomplish (and what operator you're using).
 
+The best way to illustrate the process is with a simple example. Let's stick a flat surface from one object against a flat surface on another object:
+
+.. image:: http://i.imgur.com/hro9YEB.gif
+
+As shown in the GIF above, we pick 3 vertices to define a "destination", another 3 vertices to define a "source", then hit Apply to: "Object", with our target object selected. Some important things to note:
+
+- The order that you select vertices in is respected by the addon (the final orientation when aligning planes, the start/end points of lines, etc. are all affected by your selection order)
+- You can grab the source and destination in any order (it only matters that they are both defined before you apply your operator)
+- You can still auto-grab if there are more selected vertices than the addon needs for a particular reference (you can auto-grab a line even if there are 11 points selected, for instance)
+- If your "source" comes from another mesh, or you need to do complex things like average vert locations for each point, the process will be different
+
 General Options (for most or all operators)
 ===========================================
 
@@ -21,6 +32,23 @@ Auto Grab Source
 ----------------
 
 Enabling this will grab your "source" from the selected vertices of the active object. This makes operators go faster and use less clicks (by eliminating the need to hit the "grab source" button). It only makes sense to use it in simple cases, though, where your "source" comes from real vertex locations on the active object (if your source comes from another object, don't use this).
+
+Enable Experimental
+-------------------
+
+The addon does not support operations on objects with non-uniform scaling (it will really mess up your mesh in a fun way, in fact). This option is there to warn you of that, so enable it to allow mesh operations (Apply to: "Mesh Piece" and Apply to: "Whole Mesh").
+
+-----------------------------------
+Using Measurements and Calculations
+-----------------------------------
+
+.. image:: http://i.imgur.com/dtXq2aX.gif
+
+The **Calculate and Compose** panel allows you to measure quantities in your scene and compose new references by modifying existing ones (shifting an axis to a new starting location, for instance).
+
+There are 2 slots to store things in (points, lines or planes), and based on what you load into the slot(s), you can find things like the angle between 2 lines, a plane/line intersection point, the distance between points, length of a line, etc. Unlike normal Grab buttons, the Grab buttons in this panel are special: You can store Points, Lines or Planes in any Slot, based on how many points are selected when you hit "Grab" (select 1 vert to store a Point, 2 for a Line, and 3+ for a plane).
+
+For numeric calculations, like Line Length, the result will appear in the "Result" field (under Slot 2). For geometric calculations, like "Intersect Line/Plane", the result will appear in the Result Slot (Slot 3). By default, results of your calculations are always copied to either the system clipboard (for numeric results), or internal storage (for geometric results). That way, you can easily paste your calculation results during a transformation (ctrl + v for numeric results, or "Paste" under the geometry editor, for geometric results).
 
 -------------------------
 Available Transformations
@@ -220,3 +248,12 @@ Subtract Lines (Line + Line)
 | 
 
 Creates a new Line item by performing vector subtraction of the two Line item targets (first line minus second line).
+
+
+
+
+
+
+
+
+
