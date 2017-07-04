@@ -54,6 +54,40 @@ For numeric calculations, like Line Length, the result will appear as a value in
 
 By default, results of your calculations are always copied to either the system clipboard (for numeric results), or internal storage (for geometric results). That way, you can easily paste your calculation results during a transformation (ctrl + v for numeric results, or "Paste" under the geometry editor, for geometric results).
 
+------------------------------------
+Picking References/Grabbing Geometry
+------------------------------------
+
+All of the operators work on reference features (Point, Line and Plane items). For example, the Align Planes operator requires a "source plane" and a "destination plane". As described on the wiki homepage, reference features are nothing but groups of point coordinates. In other words, they're groups of locations: One for a Point item, two for a Line item, and three for a Plane item.
+
+It's pretty common to use real geometry to define your references (like picking an edge to rotate around). So, the addon has a bunch of built-in tools that make it easy to grab coordinates from actual mesh vertices.
+
+But there are also a lot of tools for grabbing coordinates from other places. It's important to note that:
+
+- You can grab each sub-point separately for multi-point items (Lines and Planes) if you want to
+- Each sub-point (for all reference features) has a standard set of coordinate grabbing buttons available
+- There are no limitations on how your define your Points, Lines and Planes (You can grab from multiple meshes, set each point by averaging the location of multiple selected verts, etc.)
+
+Available sub-point coordinate grabbers (on each sub-point in a Point, Line or Plane):
+
+- Grab from selected vert coordinates (global)
+- Grab from selected vert coordinates (local)
+- Grab from the 3D cursor
+- Grab average coordinates of all selected verts
+
+Available whole-item coordinate grabbers:
+
+-Point items
+    - Grab All (global)
+    - Grab All (local)
+- Line items
+    - Grab All (global)
+    - Grab All (local)
+    - Grab Normal (from selected faces in edit mode)
+- Plane
+    - Grab All (global)
+    - Grab All (local)
+
 -------------------------
 Available Transformations
 -------------------------
