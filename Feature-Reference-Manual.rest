@@ -77,7 +77,7 @@ Available sub-point coordinate grabbers (on each sub-point in a Point, Line or P
 
 Available whole-item coordinate grabbers:
 
--Point items
+- Point items
     - Grab All (global)
     - Grab All (local)
 - Line items
