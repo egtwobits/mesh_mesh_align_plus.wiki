@@ -64,6 +64,7 @@ It's pretty common to use real geometry to define your references (like picking 
 
 But there are also a lot of tools for grabbing coordinates from other places. It's important to note that:
 
+- You don't have to actually see something to use it as a reference
 - You can grab each sub-point separately for multi-point items (Lines and Planes) if you want to
 - Each sub-point (for all reference features) has a standard set of coordinate grabbing buttons available
 - There are no limitations on how your define your Points, Lines and Planes (You can grab from multiple meshes, set each point by averaging the location of multiple selected verts, etc.)
@@ -87,6 +88,8 @@ Available whole-item coordinate grabbers:
 - Plane
     - Grab All (global)
     - Grab All (local)
+
+If you need to see where a sub-point is located in 3D space, you can use the "Send to Cursor" button below that sub-point.
 
 -------------------------
 Available Transformations
