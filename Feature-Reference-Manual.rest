@@ -28,10 +28,10 @@ As shown in the GIF above, we pick 3 vertices to define a "destination", another
 General Options (for most or all operators)
 ===========================================
 
-    Auto Grab Source
-    ----------------
+Auto Grab Source
+----------------
 
-    Enabling this will grab your "source" from the selected vertices of the active object. This makes operators go faster and use less clicks (by eliminating the need to hit the "grab source" button). It only makes sense to use it in simple cases, though, where your "source" comes from real vertex locations on the active object (if your source comes from another object, don't use this).
+Enabling this will grab your "source" from the selected vertices of the active object. This makes operators go faster and use less clicks (by eliminating the need to hit the "grab source" button). It only makes sense to use it in simple cases, though, where your "source" comes from real vertex locations on the active object (if your source comes from another object, don't use this).
 
 Enable Experimental
 -------------------
