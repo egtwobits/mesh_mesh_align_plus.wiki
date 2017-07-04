@@ -85,7 +85,7 @@ Available whole-item coordinate grabbers:
     - Grab All (global)
     - Grab All (local)
     - Grab Normal (from selected faces in edit mode)
-- Plane
+- Plane items
     - Grab All (global)
     - Grab All (local)
 
