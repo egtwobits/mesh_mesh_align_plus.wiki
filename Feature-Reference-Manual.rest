@@ -60,24 +60,13 @@ Picking References/Grabbing Geometry
 
 All of the operators work on reference features (Point, Line and Plane items). For example, the Align Planes operator requires a "source plane" and a "destination plane". As described on the wiki homepage, reference features are nothing but groups of point coordinates. In other words, they're groups of locations: One for a Point item, two for a Line item, and three for a Plane item.
 
-It's pretty common to use real geometry to define your references (like picking an edge to rotate around). So, the addon has a bunch of built-in tools that make it easy to grab coordinates from actual mesh vertices.
+It's pretty common to use real vertex coordinates to define Point, Line and Plane references, so the addon has a bunch of built-in tools that make it easy to fast-grab coordinates for an item from actual mesh vertices.
 
-But there are also a lot of tools for grabbing coordinates from other places. It's important to note that:
+But since reference features are just coordinates, you can get them from practically anywhere (not just vertex coordinates). If you want to, you can grab each sub-point of a Plane item from a separate mesh, for instance. Or, grab one point from the 3D cursor, another from the midpoint of an edge, and another from local vertex coordinates, etc. Using these techniques in different combinations, you can define sophisticated, abstract/implied geometric structures.
 
-- You don't have to actually see something to use it as a reference
-- You can grab each sub-point separately for multi-point items (Lines and Planes) if you want to
-- Each sub-point (for all reference features) has a standard set of coordinate grabbing buttons available
-- There are no limitations on how your define your Points, Lines and Planes (You can grab from multiple meshes, set each point by averaging the location of multiple selected verts, etc.)
+Here are all of the available coordinate grabbing features:
 
-Available sub-point coordinate grabbers (on each sub-point in a Point, Line or Plane):
-
-- Grab from selected vert coordinates (global)
-- Grab from selected vert coordinates (local)
-- Grab from the 3D cursor
-- Grab average coordinates of all selected verts
-
-Available whole-item coordinate grabbers:
-
+**Point/Line/Plane (whole item) coordinate grabbers**
 - Point items
     - Grab All (global)
     - Grab All (local)
@@ -89,7 +78,19 @@ Available whole-item coordinate grabbers:
     - Grab All (global)
     - Grab All (local)
 
-If you need to see where a sub-point is located in 3D space, you can use the "Send to Cursor" button below that sub-point.
+**Sub-point coordinate grabbers (on each sub-point in a Point, Line or Plane)**
+- Grab from selected vert coordinates (global)
+- Grab from selected vert coordinates (local)
+- Grab from the 3D cursor
+- Grab average coordinates of all selected verts
+
+Also, it's important to note that:
+
+- Selection order is respected in vertex-select mode (this affects where the start and end points of Line items are and the final orientation of a plane in Quick Align Planes, for instance)
+- The Grab All buttons work even when there are MORE vertices selected than the current item needs (so you can auto-grab a Line item even when 11 verts are selected)
+- You can use Grab All in any mode (vert select, edge select or face select mode), as long as you have the minimum number of verts selected (1, 2 or 3 verts for Point, Line and Plane items)
+
+If you need to see where a sub-point that you grabbed is located in 3D space, you can use the "Send to Cursor" button below that sub-point.
 
 -------------------------
 Available Transformations
