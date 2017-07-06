@@ -67,6 +67,7 @@ But since reference features are just coordinates, you can get them from practic
 Here are all of the available coordinate grabbing features:
 
 **Point/Line/Plane (whole item) coordinate grabbers**
+
 - Point items
     - Grab All (global)
     - Grab All (local)
@@ -79,6 +80,7 @@ Here are all of the available coordinate grabbing features:
     - Grab All (local)
 
 **Sub-point coordinate grabbers (on each sub-point in a Point, Line or Plane)**
+
 - Grab from selected vert coordinates (global)
 - Grab from selected vert coordinates (local)
 - Grab from the 3D cursor
