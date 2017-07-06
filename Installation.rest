@@ -1,4 +1,3 @@
-
 -----------------
 Released Versions
 -----------------
@@ -20,5 +19,5 @@ https://github.com/egtwobits/mesh-align-plus/tree/develop
 "testing" branch (usually has a somewhat older, more stable set of features for public testing):
 https://github.com/egtwobits/mesh-align-plus/tree/testing
 
-Feature branches (replace with the feature branch name of your choosing to get the latest version of):
+Feature branches (replace the last part with the feature branch name of your choosing to get the latest version of a particular feature):
 https://github.com/egtwobits/mesh-align-plus/tree/calculate-panel
