@@ -3,7 +3,7 @@
 Users choose from a basic set of operations, pick reference points, and apply their custom transformations to a variety of targets. Flexible reference picking and a depth of customization enable sophisticated results.
 
 .. image:: http://i.imgur.com/oDkfqNk.gif
-IMG
+.. image:: http://i.imgur.com/qlUZwPC.gifv
 IMG
 
 A few things make Mesh Align Plus special. These features are listed below.
