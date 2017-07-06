@@ -43,6 +43,7 @@ Using Measurements and Calculations
 -----------------------------------
 
 .. image:: http://i.imgur.com/dtXq2aX.gif
+**Pictured:** *We store an edge in Slot 1, another edge in Slot 2, and find the angle between them with the "Angle of Lines" Calculation. This value is auto-copied to the system clipboard, which we then paste while performing an Axis Rotate operation*
 
 The **Calculate and Compose** panel allows you to measure quantities in your scene and compose new references by modifying existing ones (shifting an axis to a new starting location, for instance).
 
