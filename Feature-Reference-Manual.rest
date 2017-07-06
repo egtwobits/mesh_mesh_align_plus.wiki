@@ -38,23 +38,6 @@ Enable Experimental
 
 The addon does not support operations on objects with non-uniform scaling (it will really mess up your mesh in a fun way, in fact). This option is there to warn you of that, so enable it to allow mesh operations (Apply to: "Mesh Piece" and Apply to: "Whole Mesh").
 
------------------------------------
-Using Measurements and Calculations
------------------------------------
-
-.. image:: http://i.imgur.com/dtXq2aX.gif
-**Pictured:** *We store an edge in Slot 1, another edge in Slot 2, and find the angle between them with the "Angle of Lines" Calculation. This value is auto-copied to the system clipboard, which we then paste during an Axis Rotate operation*
-
-The **Calculate and Compose** panel allows you to measure quantities in your scene and compose new references by modifying existing ones (shifting an axis to a new starting location, for instance).
-
-There are 2 slots to store things in (points, lines or planes), and based on what you load into the slot(s), you can find things like the angle between 2 lines, a plane/line intersection point, the distance between points, length of a line, etc.
-
-Unlike normal Grab buttons, the Grab buttons in this panel are special: based on how many points are selected when you hit "Grab", the item type will change (select 1 vert to store a Point, 2 for a Line, and 3+ for a plane). You can manually edit the item type (and all of its other settings) by clicking the triangle next to that item (to expand/open its geometry editor).
-
-For numeric calculations, like Line Length, the result will appear as a value in the "Result" field (under Slot 2). For geometric calculations, like "Intersect Line/Plane", the result will appear in the Result Slot (Slot 3) as a Point, Line or Plane item.
-
-By default, results of your calculations are always copied to either the system clipboard (for numeric results), or internal storage (for geometric results). That way, you can easily paste your calculation results during a transformation (ctrl + v for numeric results, or "Paste" under the geometry editor, for geometric results).
-
 ------------------------------------
 Picking References/Grabbing Geometry
 ------------------------------------
@@ -94,6 +77,23 @@ Also, it's important to note that:
 - You can use Grab All in any mode (vert select, edge select or face select mode), as long as you have the minimum number of verts selected (1, 2 or 3 verts for Point, Line and Plane items)
 
 If you need to see where a sub-point that you grabbed is located in 3D space, you can use the "Send to Cursor" button below that sub-point.
+
+-----------------------------------
+Using Measurements and Calculations
+-----------------------------------
+
+.. image:: http://i.imgur.com/dtXq2aX.gif
+**Pictured:** *We store an edge in Slot 1, another edge in Slot 2, and find the angle between them with the "Angle of Lines" Calculation. This value is auto-copied to the system clipboard, which we then paste during an Axis Rotate operation*
+
+The **Calculate and Compose** panel allows you to measure quantities in your scene and compose new references by modifying existing ones (shifting an axis to a new starting location, for instance).
+
+There are 2 slots to store things in (points, lines or planes), and based on what you load into the slot(s), you can find things like the angle between 2 lines, a plane/line intersection point, the distance between points, length of a line, etc.
+
+Unlike normal Grab buttons, the Grab buttons in this panel are special: based on how many points are selected when you hit "Grab", the item type will change (select 1 vert to store a Point, 2 for a Line, and 3+ for a plane). You can manually edit the item type (and all of its other settings) by clicking the triangle next to that item (to expand/open its geometry editor).
+
+For numeric calculations, like Line Length, the result will appear as a value in the "Result" field (under Slot 2). For geometric calculations, like "Intersect Line/Plane", the result will appear in the Result Slot (Slot 3) as a Point, Line or Plane item.
+
+By default, results of your calculations are always copied to either the system clipboard (for numeric results), or internal storage (for geometric results). That way, you can easily paste your calculation results during a transformation (ctrl + v for numeric results, or "Paste" under the geometry editor, for geometric results).
 
 -------------------------
 Available Transformations
