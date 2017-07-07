@@ -6,24 +6,27 @@ Below you will find a (mostly) comprehensive reference specification for all Mes
 Using Operators
 ---------------
 
-The general process for using an operator is:
+The basic process for using an operator is:
 
-- Pick an operator (are we aligning points? or rotating around an axis?)
-- Define references (which two points are we aligning? which edge are we rotating around?)
-- Apply to your target (could be an object, selected verts, or an entire mesh)
+- Pick references (the guides you supply will determine how your parts move)
+- Select your target (can be an object, a selected area of a mesh, etc.)
+- Apply the operator, by hitting the right "Apply to:" button
 
-The addon is designed to be flexible, so the exact steps will vary based on what you're trying to accomplish (and what operator you're using).
+The addon is designed to be flexible, so the exact steps will vary based on the complexity of your task and what operator you're using.
 
 The best way to illustrate the process is with a simple example. Let's stick a flat surface from one object against a flat surface on another object:
 
 .. image:: http://i.imgur.com/hro9YEB.gif
 
-As shown in the GIF above, we pick 3 vertices to define a "destination", another 3 vertices to define a "source", then hit Apply to: "Object", with our target object selected. Some important things to note:
+Pcitured: We pick 3 vertices to define a "destination", another 3 vertices to define a "source", then hit Apply to: "Object", with our target object selected.
 
-- The order that you select vertices in is respected by the addon (the final orientation when aligning planes, the start/end points of lines, etc. are all affected by your selection order)
-- You can grab the source and destination in any order (it only matters that they are both defined before you apply your operator)
-- You can still grab-all if there are more selected vertices than the addon needs for a particular reference (you can auto-grab a line even if there are 11 points selected, for instance)
-- If your "source" comes from another mesh, or you need to do complex things like average vert locations for each point, the process will be different
+Your task might be different. Remembering these things can help you navigate the process:
+
+- The process boils down to this, conceptually:
+    - Define a kind of motion (by choosing an operator and supplying references)
+    - Decide what your motion should be applied to (then hit the right apply button)
+- The motion you define doesn't HAVE to be directly related to the references you supply (that way, you're free to use your references to describe RELATIONSHIPS in space, instead of just concrete parts and features)
+- You can provide references (grab geometry) in any order, just remember to define them all as the first part of the process
 
 General Options (for most or all operators)
 ===========================================
