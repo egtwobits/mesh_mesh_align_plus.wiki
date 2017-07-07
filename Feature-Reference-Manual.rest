@@ -20,7 +20,7 @@ The best way to illustrate the process is with a simple example. Let's stick a f
 
 Pcitured: We pick 3 vertices to define a "destination", another 3 vertices to define a "source", then hit Apply to: "Object", with our target object selected.
 
-Your task might be different. Remembering these things can help you navigate the process\:
+Your task might be different. Remembering these things can help you navigate the process:
 
 - The process boils down to this, conceptually:
     - Define a kind of motion (by choosing an operator and supplying references)
