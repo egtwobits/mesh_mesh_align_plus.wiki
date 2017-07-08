@@ -1,4 +1,4 @@
-**Mesh Align Plus** helps you move things around, precisely: arrange objects in your scene, align mesh parts to each other while you're modeling, and create complex custom transformations using measurements from your models.
+(WIP FOR v0.4.0) **Mesh Align Plus** helps you move things around, precisely: arrange objects in your scene, align mesh parts to each other while you're modeling, and create complex custom transformations using measurements from your models.
 
 Users choose from a basic set of operations, pick reference points, and apply their custom transformations to a variety of targets. Flexible reference picking and a depth of customization enable sophisticated results.
 
