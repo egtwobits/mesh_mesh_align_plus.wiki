@@ -55,9 +55,7 @@ It is important to note that the references you defined don't have to be related
 
 .. image:: http://i.imgur.com/0zOztFW.gif
 
-Or, you could use a containing shape as the basis to move a set of related items, for instance:
-
-.. image:: http://i.imgur.com/sxBGDVs.gif
+Hopefully you're getting a sense of what that means. Use your imagination!
 
 Another important feature is multi-object editing, which lets you apply a single operator to multiple selected objects (note that if you use the "Auto Grab Source" feature in the Quick Tools, the source will be auto-grabbed from the *active* object's selected verts, which in blender has a yellow outline rather than an orange outline):
 
