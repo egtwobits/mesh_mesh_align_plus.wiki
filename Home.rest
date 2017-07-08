@@ -21,11 +21,11 @@ But a reference feature doesn't HAVE to be a visible part. Imagine an invisible 
 .. image:: http://i.imgur.com/JOa7Fcd.gif
 **Pictured:** *The "Align Lines" operator is used to align a rod-shaped object precisely between a set of curved bars. The start and end points of the "destination" axis are set independently, in each case by averaging the location of two selected verts.*
 
-So, you define *HOW* to move things with the addon by specifying *LOCATIONS* that are related to the way your part should move (three for a surface, two for a line, one for a point). It's often convenient to grab locations from REAL GEOMETRY, so there are some easy built-in ways to do that. But your reference features certainly DO NOT HAVE to be real vertices.
+So, you define **HOW** to move things with the addon by specifying *LOCATIONS* that are related to the way your part should move (three for a surface, two for a line, one for a point). It's often convenient to grab locations from REAL GEOMETRY, so there are some easy built-in ways to do that. But your reference features certainly DO NOT HAVE to be real vertices.
 
 Some examples of non-real locations you might want to grab are the 3D cursor, average vertex locations, and face normals. There are built in tools for grabbing coordinates from all of these (and you can compose each point of multi-point items like faces and lines out of any combination of these).
 
-THEN, you specify WHAT you want to move by hitting the right "Apply to" button. This brings us to our next point:
+**THEN**, you specify **WHAT** you want to move by hitting the right "Apply to" button. This brings us to our next point:
 
 -------------------------------
 Apply to whatever you want!
