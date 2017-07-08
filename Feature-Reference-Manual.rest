@@ -66,7 +66,7 @@ Here are all of the available coordinate grabbing features:
     - Grab All (global)
     - Grab All (local)
 
-.. image:: [Imgur](http://i.imgur.com/giBMSk7.png)
+.. image:: http://i.imgur.com/giBMSk7.png
 
 **Pictured:** *Auto-grab functions, both expanded and collapsed, for a Line item*
 
@@ -77,7 +77,7 @@ Here are all of the available coordinate grabbing features:
 - Grab from the 3D cursor
 - Grab average coordinates of all selected verts
 
-.. image:: [Imgur](http://i.imgur.com/TG8rgG5.png)
+.. image:: http://i.imgur.com/TG8rgG5.png
 
 **Pictured:** *Grab functions available for all sub-points. This is the subpoint for a Plane item's second point, point B (the pivot)*
 
