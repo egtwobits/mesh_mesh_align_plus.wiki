@@ -66,7 +66,7 @@ Here are all of the available coordinate grabbing features:
     - Grab All (global)
     - Grab All (local)
 
-.. image:: http://i.imgur.com/giBMSk7.png
+.. image:: http://i.imgur.com/QUe19u1.png
 
 **Pictured:** *Auto-grab functions, both expanded and collapsed, for two Line items.*
 
