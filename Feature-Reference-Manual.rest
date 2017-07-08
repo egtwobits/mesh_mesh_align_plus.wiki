@@ -68,7 +68,7 @@ Here are all of the available coordinate grabbing features:
 
 .. image:: http://i.imgur.com/giBMSk7.png
 
-**Pictured:** *Auto-grab functions, both expanded and collapsed, for two Line items*
+**Pictured:** *Auto-grab functions, both expanded and collapsed, for two Line items.*
 
 **Sub-point coordinate grabbers (on each sub-point in a Point, Line or Plane)**
 
@@ -79,7 +79,7 @@ Here are all of the available coordinate grabbing features:
 
 .. image:: http://i.imgur.com/TG8rgG5.png
 
-**Pictured:** *Grab functions available for all sub-points. This is the subpoint for a Plane item's second point, point B (the pivot)*
+**Pictured:** *Grab functions available for all sub-points. This is the subpoint for a Plane item's second point, point B (the pivot).*
 
 Also, it's important to note that:
 
