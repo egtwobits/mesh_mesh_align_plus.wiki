@@ -68,7 +68,7 @@ Here are all of the available coordinate grabbing features:
 
 .. image:: http://i.imgur.com/giBMSk7.png
 
-**Pictured:** *Auto-grab functions, both expanded and collapsed, for a Line item*
+**Pictured:** *Auto-grab functions, both expanded and collapsed, for two Line items*
 
 **Sub-point coordinate grabbers (on each sub-point in a Point, Line or Plane)**
 
