@@ -66,12 +66,20 @@ Here are all of the available coordinate grabbing features:
     - Grab All (global)
     - Grab All (local)
 
+.. image:: [Imgur](http://i.imgur.com/giBMSk7.png)
+
+**Pictured:** *Auto-grab functions, both expanded and collapsed, for a Line item*
+
 **Sub-point coordinate grabbers (on each sub-point in a Point, Line or Plane)**
 
 - Grab from selected vert coordinates (global)
 - Grab from selected vert coordinates (local)
 - Grab from the 3D cursor
 - Grab average coordinates of all selected verts
+
+.. image:: [Imgur](http://i.imgur.com/TG8rgG5.png)
+
+**Pictured:** *Grab functions available for all sub-points. This is the subpoint for a Plane item's second point, point B (the pivot)*
 
 Also, it's important to note that:
 
