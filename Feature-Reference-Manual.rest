@@ -210,7 +210,7 @@ New Line from Point (Single Point)
 ==================================
 | **Calculation Type:** Single Item
 | **Input:** Point
-| **Output:** New Line item (shows in the Advanced Tools list)
+| **Output:** New Line item (copied to Result/Slot 3 in Calculate/Compose Panel)
 | 
 
 Useful for turning a Point into a Line from the origin. Creates a new Line item with the "Line Start" equal to the world origin (0, 0, 0), and the "Line End" equal to the Point's coordinates.
@@ -230,7 +230,7 @@ New Line from Origin (Single Line)
 ==================================
 | **Calculation Type:** Single Item
 | **nput:** Line
-| **Output:** New Line item (shows in the Advanced Tools list)
+| **Output:** New Line item (copied to Result/Slot 3 in Calculate/Compose Panel)
 | 
 
 Moves the current line from its original starting location to the world origin (direction and magnitude remain the same).
@@ -240,7 +240,7 @@ Get Plane Normal (Normalized), (Single Plane)
 =============================================
 | **Calculation Type:** Single Item
 | **Input:** Plane
-| **Output:** New Line item (shows in the Advanced Tools list)
+| **Output:** New Line item (copied to Result/Slot 3 in Calculate/Compose Panel)
 | 
 
 Calculates the normal of the current Plane item, with the resulting length set to 1 (normalized).
@@ -260,7 +260,7 @@ New Line from Points (Point + Point)
 ====================================
 | **Calculation Type:** Multi-Item
 | **Input:** Point + Point
-| **Output:** New Line item (shows in the Advanced Tools list)
+| **Output:** New Line item (copied to Result/Slot 3 in Calculate/Compose Panel)
 | 
 
 Useful for creating a line from two points. Creates a new Line item, with the "Line Start" equal to the first target, and the "Line End" equal to the second target.
@@ -270,7 +270,7 @@ New Line at Point (Point + Line)
 ================================
 | **Calculation Type:** Multi-Item
 | **Input:** Point + Line
-| **Output:** New Line item (shows in the Advanced Tools list)
+| **Output:** New Line item (copied to Result/Slot 3 in Calculate/Compose Panel)
 | 
 
 Useful for moving a line to a new location (shifting an axis of rotation, for instance). Creates a new Line item, with the "Line Start" equal to the Point location, but with the magnitude and direction equal to the Line item's.
@@ -290,7 +290,7 @@ Add Lines (Line + Line)
 =======================
 | **Calculation Type:** Multi-Item
 | **Input:** Line + Line
-| **Output:** New Line item (shows in the Advanced Tools list)
+| **Output:** New Line item (copied to Result/Slot 3 in Calculate/Compose Panel)
 | 
 
 Creates a new Line item by performing vector addition of the two Line item targets.
@@ -300,13 +300,20 @@ Subtract Lines (Line + Line)
 ============================
 | **Calculation Type:** Multi-Item
 | **Input:** Line + Line
-| **Output:** New Line item (shows in the Advanced Tools list)
+| **Output:** New Line item (copied to Result/Slot 3 in Calculate/Compose Panel)
 | 
 
 Creates a new Line item by performing vector subtraction of the two Line item targets (first line minus second line).
 
 
+Intersect Line/Plane (Line + Plane)
+================================
+| **Calculation Type:** Multi-Item
+| **Input:** Line + Plane
+| **Output:** New Point item (copied to Result/Slot 3 in Calculate/Compose Panel)
+| 
 
+Creates a new Point item, where the supplied Line would intersect the supplied Plane (reports an error if the two do not intersect).
 
 
 
