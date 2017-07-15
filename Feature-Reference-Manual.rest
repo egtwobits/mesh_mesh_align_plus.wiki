@@ -147,7 +147,9 @@ Flips the "Start" and "End" points of the "Source Line", so that when aligned, t
 
 Align Planes
 ============
-Moves and aligns a "Source Plane" so that it sits flat against a "Destination Plane" (making them coplanar). Before/After:
+Moves and aligns a "Source Plane" so that it sits flat against a "Destination Plane" (making them coplanar).
+
+More Details: The first 3 verts grabbed for each plane (in order) become points A, B and C. Point B defines a "pivot", so that the source's point B sits in the same location as the destination's point B after the alignment. Line BA on the source will point in the same direction as Line BA on the destination after the alignment (so, the first and second points together determine the rotation of the plane after alignment). Before/After:
 
 .. image:: http://i.imgur.com/hro9YEB.gif
 
