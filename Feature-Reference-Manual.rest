@@ -300,7 +300,7 @@ Gives the angle between two lines.
 
 .. image:: https://i.imgur.com/g80aTsO.gif
 
-**Pictured:** *Using "Angle of Lines" in the Calculate and compose panel, to foo*
+**Pictured:** *Using "Angle of Lines" in the Calculate and compose panel, to match the angle of two unrelated flat regions.*
 
 Add Lines (Line + Line)
 =======================
