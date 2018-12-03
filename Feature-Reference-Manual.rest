@@ -195,8 +195,8 @@ There is also an alternate "Numeric Input Mode" (pictured at the end of the GIF 
 Transformation Modifiers
 ------------------------
 
-Target Length (Numeric Input Mode only)
-.......................................
+Target Length (Numeric Input Mode only):
+........................................
 
 The target will match this length after the operator is applied.
 
