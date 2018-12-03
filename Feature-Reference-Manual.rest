@@ -232,6 +232,9 @@ Line Length (Single Line)
 
 Gives the length of the highlighted Line item, shows up in the "Result" field.
 
+.. image:: https://i.imgur.com/AgnI8cd.gif
+
+**Pictured:** *Using "Line Length" in the Calculate and compose panel, to get lengths of different edges for use in other calulations or transformations.*
 
 New Line from Origin (Single Line)
 ==================================
