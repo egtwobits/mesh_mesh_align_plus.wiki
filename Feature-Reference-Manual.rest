@@ -255,6 +255,9 @@ Get Plane Normal (Normalized), (Single Plane)
 
 Calculates the normal of the current Plane item, with the resulting length set to 1 (normalized).
 
+.. image:: https://i.imgur.com/MC0r0iQ.gif
+
+**Pictured:** *Using "Get Plane Normal" in the Calculate and compose panel, to get the normal of an imaginary plane made from the points of 3 pyramids.*
 
 Distance Between Points (Point + Point)
 =======================================
