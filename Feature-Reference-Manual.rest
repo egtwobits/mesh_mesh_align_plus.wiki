@@ -217,12 +217,11 @@ New Line from Point (Single Point)
 | **Output:** New Line item (copied to Result/Slot 3 in Calculate/Compose Panel)
 | 
 
+Useful for turning a Point into a Line from the origin. Creates a new Line item with the "Line Start" equal to the world origin (0, 0, 0), and the "Line End" equal to the Point's coordinates.
+
 .. image:: https://i.imgur.com/aTESkP0.gif
 
 **Pictured:** *Using "New Line from Point" in the Calculate and compose panel, to make an axis using a single point from the world origin.*
-
-Useful for turning a Point into a Line from the origin. Creates a new Line item with the "Line Start" equal to the world origin (0, 0, 0), and the "Line End" equal to the Point's coordinates.
-
 
 Line Length (Single Line)
 =========================
