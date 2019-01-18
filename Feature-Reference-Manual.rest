@@ -16,7 +16,7 @@ The addon is designed to be flexible, so the exact steps will vary based on the 
 
 The best way to illustrate the process is with a simple example. Let's stick a flat surface from one object against a flat surface on another object:
 
-.. image:: http://i.imgur.com/hro9YEB.gif
+.. image:: https://i.imgur.com/uuHKHZQ.gif
 
 **Pictured:** *We pick 3 vertices to define a "destination", another 3 vertices to define a "source", then hit Apply to: "Object", with our target object selected.*
 
