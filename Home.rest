@@ -13,12 +13,12 @@ Ghosts in the Scene (Move stuff around based on other *possibly invisible* stuff
 
 When you pick reference points, you're telling the addon how to move something, based on something else. Sticking one flat surface against another, for instance, is done by picking surface locations for your first surface (the source), and your second surface (the destination).
 
-.. image:: http://i.imgur.com/hro9YEB.gif
+.. image:: https://i.imgur.com/uuHKHZQ.gif
 **Pictured:** *The "Align Planes" operator is used to stick a flat surface from one object against a flat surface on another, separate object. 3 verts define the "first surface" or "source", and another 3 verts define the "second surface", or "destination".*
 
 But a reference feature doesn't HAVE to be a visible part. Imagine an invisible axis, for instance: you want your part to lie along some line, but there aren't any verts in that location. By using nearby geometry, you can pick start and end points to define your axis:
 
-.. image:: https://i.imgur.com/uuHKHZQ.gif
+.. image:: http://i.imgur.com/JOa7Fcd.gif
 **Pictured:** *The "Align Lines" operator is used to align a rod-shaped object precisely between a set of curved bars. The start and end points of the "destination" axis are set independently, in each case by averaging the location of two selected verts.*
 
 So, you define **HOW** to move things with the addon by specifying *LOCATIONS* that are related to the way your part should move (three for a surface, two for a line, one for a point). It's often convenient to grab locations from REAL GEOMETRY, so there are some easy built-in ways to do that. But your reference features certainly DO NOT HAVE to be real vertices.
