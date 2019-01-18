@@ -162,6 +162,10 @@ Flip Direction:
 ...............
 Flips the direction of the "Source Plane" normal, so that when aligned, the source plane's normal points in the opposite direction instead of the same direction as the destination's normal.
 
+Pivot is A:
+...............
+New default behavior, changes the final location of your item (the pivot point). The tool now matches "Point A" (the FIRST src point selected) on your source, to "Point A" on your destination (the FIRST dest point selected). The old "Classic" tool behavior matched "Point B" on the source (the SECOND src point selected), to "Point B" on the destination (the SECOND dest point selected). You can go back to the old behavior by unchecking the "Pivot is A" checbox in the tool options box.
+
 Directional Slide
 =================
 Moves a target in the direction of a supplied line. Before/After:
