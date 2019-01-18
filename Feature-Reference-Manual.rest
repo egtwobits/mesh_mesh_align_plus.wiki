@@ -153,7 +153,7 @@ More Details: The first 3 verts grabbed for each plane (in order) become points 
 
 Before/After:
 
-.. image:: http://i.imgur.com/hro9YEB.gif
+.. image:: https://i.imgur.com/uuHKHZQ.gif
 
 Transformation Modifiers
 ------------------------
@@ -164,7 +164,11 @@ Flips the direction of the "Source Plane" normal, so that when aligned, the sour
 
 Pivot is A:
 ...............
-New default behavior, changes the final location of your item (the pivot point). The tool now matches "Point A" (the FIRST src point selected) on your source, to "Point A" on your destination (the FIRST dest point selected). The old "Classic" tool behavior matched "Point B" on the source (the SECOND src point selected), to "Point B" on the destination (the SECOND dest point selected). You can go back to the old behavior by unchecking the "Pivot is A" checbox in the tool options box.
+New default behavior, changes the final location of your item (the pivot point). The tool now matches "Point A" (the FIRST src point selected) on your source, to "Point A" on your destination (the FIRST dest point selected).
+
+The old "Classic" tool behavior matched "Point B" on the source (the SECOND src point selected), to "Point B" on the destination (the SECOND dest point selected). You can go back to the old behavior (pictured below) by unchecking the "Pivot is A" checbox in the tool options box:
+
+.. image:: http://i.imgur.com/hro9YEB.gif
 
 Directional Slide
 =================
