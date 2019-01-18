@@ -18,7 +18,7 @@ When you pick reference points, you're telling the addon how to move something, 
 
 But a reference feature doesn't HAVE to be a visible part. Imagine an invisible axis, for instance: you want your part to lie along some line, but there aren't any verts in that location. By using nearby geometry, you can pick start and end points to define your axis:
 
-.. image:: http://i.imgur.com/JOa7Fcd.gif
+.. image:: https://i.imgur.com/uuHKHZQ.gif
 **Pictured:** *The "Align Lines" operator is used to align a rod-shaped object precisely between a set of curved bars. The start and end points of the "destination" axis are set independently, in each case by averaging the location of two selected verts.*
 
 So, you define **HOW** to move things with the addon by specifying *LOCATIONS* that are related to the way your part should move (three for a surface, two for a line, one for a point). It's often convenient to grab locations from REAL GEOMETRY, so there are some easy built-in ways to do that. But your reference features certainly DO NOT HAVE to be real vertices.
