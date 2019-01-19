@@ -1,26 +1,30 @@
+-------------------------------
+New versions (v0.5.0+)
+-------------------------------
 
------------------
-Released Versions
------------------
+As of v0.5.0, the addon is a Python package and can be installed using the zip file provided at the bottom of RELEASE NOTES posts here on github. It's important that you use the right zip file! Downloading the repo using the "clone or download" button on github won't work. For reference, see the image of the zip contents and install process below:
 
-Right now, the addon is a single .py file. You need to put that file directly into your Blender/2.78/scripts/addons folder (ONLY the .py file!). The best way to get the latest release is to download it from the "releases" page (under "Downloads"), at the bottom of the latest post:
+**Zip structure:**
 
-https://github.com/egtwobits/mesh-align-plus/releases
+mesh_mesh_align_plus.zip
+    | \|_ mesh_mesh_align_plus (folder)
 
+	    | \|\_ utils (folder)
 
--------------------------------------------------------
-Unreleased (and potentially less stable/buggy) Versions
--------------------------------------------------------
+	    | \|\_ __init__.py
 
-If you want to preview/test the latest *unreleased* features, you can download one of these branches below (using the green "Clone or download" button), unzip, and place the .py file in the location noted above (the addons directory).
+	    | \|\_ advanced_tools.py
 
-Alternatively, to temporarily enable a new version, you can copy the script contents into the Blender text editor, then hit the "Run Script" button in the header (disable previous versions of the addon first, and don't save/use these versions on any important files).
+	    | \|\_ ...
 
-"develop" branch (usually has an expansive set of the newest unreleased features):
-https://github.com/egtwobits/mesh-align-plus/tree/develop
+.. image:: https://i.imgur.com/p42TtFq.png
 
-"testing" branch (usually has a somewhat older, more stable set of features for public testing):
-https://github.com/egtwobits/mesh-align-plus/tree/testing
+Install with Blender's built in addon installer button (install from zip):
 
-Feature branches (replace the last part with the feature branch name of your choosing to get the latest version of a particular feature):
-https://github.com/egtwobits/mesh-align-plus/tree/calculate-panel
+.. image:: https://i.imgur.com/vmAbTnt.gif
+
+-------------------------------
+Old versions (less than v0.5.0)
+-------------------------------
+
+Older versions of the addon are a single .py file. You need to put that file directly into your Blender/2.78/scripts/addons folder (ONLY the .py file!).
