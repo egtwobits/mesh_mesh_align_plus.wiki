@@ -2,7 +2,7 @@
 New Versions (v0.5.0 or later)
 -------------------------------
 
-As of v0.5.0, the addon is a Python package and can be installed using the zip file provided at the bottom of RELEASE NOTES posts here on github. It's important that you use the right zip file! Downloading the repo using the "clone or download" button on github won't work. For reference, see the image of the zip contents and install process below:
+As of v0.5.0, the addon is a Python package and can be installed using the zip file provided at the bottom of `release notes <https://github.com/egtwobits/mesh_mesh_align_plus/releases>`_ posts here on github. It's important that you use the right zip file! Downloading the repo using the "clone or download" button on github won't work. For reference, see the image of the zip contents and install process below:
 
 **Zip structure:**
 
