@@ -1,5 +1,5 @@
 -------------------------------
-New versions (v0.5.0+)
+New Versions (v0.5.0+)
 -------------------------------
 
 As of v0.5.0, the addon is a Python package and can be installed using the zip file provided at the bottom of RELEASE NOTES posts here on github. It's important that you use the right zip file! Downloading the repo using the "clone or download" button on github won't work. For reference, see the image of the zip contents and install process below:
@@ -24,7 +24,7 @@ Install with Blender's built in addon installer button (install from zip):
 .. image:: https://i.imgur.com/vmAbTnt.gif
 
 -------------------------------
-Old versions (less than v0.5.0)
+Old Versions (less than v0.5.0)
 -------------------------------
 
 Older versions of the addon are a single .py file. You need to put that file directly into your Blender/2.78/scripts/addons folder (ONLY the .py file!).
