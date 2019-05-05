@@ -2,6 +2,8 @@
 New Versions (v0.5.0 or later)
 -------------------------------
 
+NOTE: v0.5.0+ only supports Blender 2.8x
+
 As of v0.5.0, the addon is a Python package and can be installed using the zip file provided with any `release notes <https://github.com/egtwobits/mesh_mesh_align_plus/releases>`_ posts here on github. It's important that you use the right zip file! Downloading the repo using the "clone or download" button on github won't work. For reference, see the image of the zip contents and install process below:
 
 **Zip structure:**
