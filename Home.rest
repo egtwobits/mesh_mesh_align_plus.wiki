@@ -1,3 +1,7 @@
+*(Quick Note):* *Don't use the* **"Clone or Download"** *button, read* `install instructions here`_!
+
+.. _`install instructions here`: https://github.com/egtwobits/mesh_mesh_align_plus/wiki/Installation
+
 **Mesh Align Plus** helps you move things around, precisely: arrange objects in your scene, align mesh parts to each other while you're modeling, and create complex custom transformations using measurements from your models.
 
 Users choose from a basic set of operations, pick reference points, and apply their custom transformations to a variety of targets. Flexible reference picking and a depth of customization enable sophisticated results.
