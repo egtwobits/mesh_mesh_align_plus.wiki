@@ -6,11 +6,13 @@ Below you will find a (mostly) comprehensive reference specification for all Mes
 YouTube Tutorials
 -----------------
 
-Mesh Align Plus v0.4.0: Basics:
-https://www.youtube.com/watch?v=VBoic2MIC8U
+* `Mesh Align Plus v0.4.0, Basics`_
 
-Mesh Align Plus (v0.6.0): Calculate and Compose
-https://www.youtube.com/watch?v=OBtydm880Bs
+.. _`Mesh Align Plus v0.4.0, Basics`: https://www.youtube.com/watch?v=VBoic2MIC8U
+
+* `Mesh Align Plus (v0.6.0), Calculate and Compose`_
+
+.. _`Mesh Align Plus (v0.6.0), Calculate and Compose`: https://www.youtube.com/watch?v=OBtydm880Bs
 
 ---------------
 Using Operators
