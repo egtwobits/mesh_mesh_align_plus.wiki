@@ -6,9 +6,15 @@ Below you will find a (mostly) comprehensive reference specification for all Mes
 YouTube Tutorials
 -----------------
 
-* `Mesh Align Plus v0.4.0, Basics`_
+Quickstart: Core Concepts
 
-.. _`Mesh Align Plus v0.4.0, Basics`: https://www.youtube.com/watch?v=VBoic2MIC8U
+.. image:: https://i.postimg.cc/XYPkkBS9/thumb1.png
+     :target: https://youtu.be/YwR8RMdYelo
+
+Quickstart: Lightning Ops Tour
+
+.. image:: https://i.postimg.cc/BbdKkksp/thumb2.png
+     :target: https://youtu.be/bzuZvq3ge0Y
 
 * `Mesh Align Plus (v0.6.0), Calculate and Compose`_
 
