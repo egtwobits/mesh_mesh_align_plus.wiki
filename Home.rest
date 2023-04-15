@@ -1,126 +1,249 @@
-*(Quick Note):* *Don't use the* **"Clone or Download"** *button, read* `install instructions here`_!
+**THIS DOCUMENT IS BEING UPDATED (WORK IN PROGRESS)**
 
-.. _`install instructions here`: https://github.com/egtwobits/mesh_mesh_align_plus/wiki/Installation
+*For a high level overview of the addon's features, see the [landing page](https://github.com/egtwobits/mesh_mesh_align_plus)*
 
-**Mesh Align Plus** helps you move things around, precisely: arrange objects in your scene, align mesh parts to each other while you're modeling, and create complex custom transformations using measurements from your models.
+This page has detailed reference material for all of the features and options in the addon.
 
-Users choose from a basic set of operations, pick reference points, and apply their custom transformations to a variety of targets. Flexible reference picking and a depth of customization enable sophisticated results.
+# Top Level Addon Information
 
-.. image:: https://i.imgur.com/H8qAaUz.gif
+![addon_tab1](https://user-images.githubusercontent.com/15041801/232247156-2aa4b88a-4740-43e3-b327-14aea593f480.png)
+**Pictured:** *Mesh Align Plus tools in the `Align` tab in the 3D View sidebar*
 
+The addon shows up in the 3D View sidebar (shorcut `N`). There are 10 panels, click the links below to go to the section for that tool/panel:
 
-A few things make Mesh Align Plus special. These features are listed below.
+- Main align/transform tools:
+    - [Align Points](#Align-Points)
+    - [Align Lines](#Align-Lines)
+    - [Align Planes](#Align-Planes)
+    - [Axis Rotate](#Axis-Rotate)
+    - [Directional Slide](#Directional-Slide)
+    - [Match Edge Scale](#Match-Edge-Scale)
+- Extra tools
+    - [Distribute Objects](#Distribute-Objects)
+    - [Align Objects](#Align-Objects)
+- Helper panels
+    - [Calculate and Compose](#Calculate-and-Compose)
+    - [Geometry Manager](#Geometry-Manager)
 
--------------------------------------------------------------------------------------
-Ghosts in the Scene (Move stuff around based on other *possibly invisible* stuff)
--------------------------------------------------------------------------------------
+## Installation
 
-When you pick reference points, you're telling the addon how to move something, based on something else. Sticking one flat surface against another, for instance, is done by picking surface locations for your first surface (the source), and your second surface (the destination).
+Mesh Align Plus should only be installed from the `mesh_mesh_align_plus.zip` files found on the [releases page](https://github.com/egtwobits/mesh_mesh_align_plus/releases), attached to the end of each release announcement (don't zip and download the repo). These zip files are specifically formatted to work with Blender's addon system.
 
-.. image:: https://i.imgur.com/uuHKHZQ.gif
-**Pictured:** *The "Align Planes" operator is used to stick a flat surface from one object against a flat surface on another, separate object. 3 verts define the "first surface" or "source", and another 3 verts define the "second surface", or "destination".*
+Once you have the right file, use Blender's addon installation feature to load it (`Edit` > `Preferences` > `Addons` > `Install`), and check the checkbox next to the addon name to enable and use it.
 
-But a reference feature doesn't HAVE to be a visible part. Imagine an invisible axis, for instance: you want your part to lie along some line, but there aren't any verts in that location. By using nearby geometry, you can pick start and end points to define your axis:
+# How to use Mesh Align Plus
 
-.. image:: http://i.imgur.com/JOa7Fcd.gif
-**Pictured:** *The "Align Lines" operator is used to align a rod-shaped object precisely between a set of curved bars. The start and end points of the "destination" axis are set independently, in each case by averaging the location of two selected verts.*
+## Ingredients that all tools need
 
-So, you define **HOW** to move things with the addon by specifying *LOCATIONS* that are related to the way your part should move (three for a surface, two for a line, one for a point). It's often convenient to grab locations from REAL GEOMETRY, so there are some easy built-in ways to do that. But your reference features certainly DO NOT HAVE to be real vertices.
+As noted on the [landing page](https://github.com/egtwobits/mesh_mesh_align_plus), all main tools need the same basic information to work:
 
-Some examples of non-real locations you might want to grab are the 3D cursor, average vertex locations, and face normals. There are built in tools for grabbing coordinates from all of these (and you can compose each point of multi-point items like faces and lines out of any combination of these).
+- A source alignment key
+- Maybe a destination alignment key *(for when one thing is being aligned TO something else)*
+- A target(s)
 
-**THEN**, you specify **WHAT** you want to move by hitting the right "Apply to" button. This brings us to our next point:
+Both easy mode and expert mode collect this information in different ways, with different workflows and steps.
 
--------------------------------
-Apply to whatever you want!
--------------------------------
+## Alignment keys, and why they're special
 
-Once you define reference points that tell the addon *HOW* your target part should move, you can then pick WHAT that movement gets APPLIED to. There are a few options:
+Alignment keys (also called transformation keys) tell the addon which surfaces (or edges, or other geometry) you want to align. They are always one of these (and they're editable):
 
-Apply to: Object
-================
-As you probably guessed, this moves the entire object based on your references (pictured below):
+- Point (1 point)
+- Line (2 points)
+- Plane (3 points)
 
-.. image:: http://i.imgur.com/PEBtOHy.gif
+![geom_keys_editing2](https://user-images.githubusercontent.com/15041801/232249834-622ef82d-b6e8-45a1-951b-d6e7c5af7885.png)
 
-Apply to: Mesh Piece
-====================
-This moves only the selected verts in edit-mode (typically used to move parts around while modeling), pictured below:
+**Pictured:** *Geometry editing and expanded/collapsed alignment keys*
 
-.. image:: http://i.imgur.com/krfNDVw.gif
+It's common to use actual verts, edges, or faces as your keys, but it's important to understand that **YOU DO NOT HAVE TO USE ACTUAL MESH GEOMETRY FOR YOUR KEYS!**
 
-Apply to: Whole Mesh
-====================
-This moves all verts (selected and unselected) in edit mode relative to the object origin. So your object seems to apparently move, but the object origin stays in the same place (pictured below):
+A line key is made of two points, and you can grab them many different ways:
 
-.. image:: http://i.imgur.com/XhwfJ6z.gif
+- Auto grab from any selected edge, or from any 2+ selected points
+- Grab a face normal
+- Independently set the line start and line end, by averaging the locations of two separate point clouds
+- Anything else you can think of/imagine...
 
-It is important to note that the references you defined don't have to be related in any way to the thing you apply your operator to. You could easily grab a face normal from one object, for instance, then apply an axis rotate around it to an entirely separate object (or mesh piece, etc.):
+The same is true of all alignment keys in expert mode: they consist of constituent points that you can set independently in whatever way you choose. Just hit the triangle next to the key to expand it and set/grab its points all together, or one-by-one.
 
-.. image:: http://i.imgur.com/0zOztFW.gif
+@@@ EXAMPLE IMGs, invisible axis, etc. @@
 
-Because there are no limitations on how you define references, or what mesh elements you apply your movements to, there are a rich set of possibilities for what you can accomplish with the operators.
+## Easy Mode Example
 
-Another important feature is multi-object editing, which lets you apply a single operator to multiple selected objects (note that if you use the "Auto Grab Source" feature in the Quick Tools, the source will be auto-grabbed from the *active* object's selected verts, which in blender has a yellow outline rather than an orange outline):
+Let's look at Easy Align Planes, for when you want to align faces or flat surfaces to each other.
 
-.. image:: http://i.imgur.com/I4J3VYj.gif
+GIF
 
----------------------------
-Measure and calculate stuff
----------------------------
+* **Step 1**: Select three verts (on any active object) and click "Start Alignment".
+  * **Explanation:** This sets the source alignment key, and sets the target object to the active object (the target is the thing that moves).
 
-The ability to use measurements and calculate quantities is the last thing that makes Mesh Align Plus special. Just like the operators, calculations operate on *reference features*, and the same basic principles apply: you don't have to use real geometry, you can pull coordinates from multiple objects or invisible locations, etc.
+* **Step 2**: Select some other three verts (on any active object) and click "Align to Active"
+  * **Explanation:** This sets the destination alignment key, and moves the target so that the source key aligns with the destination key.
 
-Let's say you want to measure an angle from one place, and match it to an unrelated feature somewhere else:
+## Expert Mode Example
 
-.. image:: http://i.imgur.com/dtXq2aX.gif
+Foo
 
-Or, let's say you want to use an edge as an axis for rotation, but you want to shift that axis to a new location first (another example):
+Bar
 
-.. image:: http://i.imgur.com/Oll8jHs.gif
+Biz
 
-So, measurements and calculations let you create (or maintain) relationships between objects and mesh features in your scenes. You generally pick one or two features, and ask questions about them or compare them to each other. You can use the results, which can be a number (how far away are these points from each other?), or a new reference feature (what is the normal of this plane? a new line reference!), in all of the operators.
+# Tools
 
+## Align Points
 
+**Ingredients this tool needs:**
 
+- A point source key
+- A point destination key
+- Target(s)
 
+**Description:**
 
+Aligns the target(s) so that the source point location matches the dest point location (it co-locates points).
 
+**Options:**
 
+- Flip Direction: Normally, align points moves the source point in the direction of the end point. Checking this option makes the source point move in the OPPOSITE direction of the dest point
+- Set Length Equal to One: Normally, align points moves the source point toward the destination point by an amount equal to the distance between them. Checking this box makes the source point move toward the dest point by 1 unit instead
+- Multiplier: Multiplies the move direction (normally 1.0x the distance between source and dest keys)
 
+## Align Lines
 
+**Ingredients this tool needs:**
 
+- A line source key
+- A line destination key
+- Target(s)
 
+**Description:**
 
+Aligns the target(s) so that the source line is "lined up with" or "shares the same line as" the destination line (it makes lines collinear). The starting point of the source line will match locations with the starting point of the destination line.
 
+**Options:**
 
+- Flip Direction: Flips the source line so it is aligned to the destination line, pointing the OPPOSITE direction instead of the same direction
 
+## Align Planes
 
+**Ingredients this tool needs:**
 
+- A plane source key
+- A plane destination key
+- Target(s)
 
+**Description:**
 
+Aligns the target(s) so that the source plane is flat against the destination plane (it makes faces, or flat surfaces, coplanar). The first two points of the source key form a leading edge, which will line up with the leading edge of the destination key (so, the location and rotation of the targets is determined by the first two verts from each key).
 
+**Options:**
 
+- Flip Direction: Flips the source plane during alignment, so it is aligned to the destination plane, but pointing the OPPOSITE direction (INWARD instead of OUTWARD)
 
+## Axis Rotate
 
+**Ingredients this tool needs:**
 
+- A line source key
+- Target(s)
 
+**Description:**
 
+Rotates a target around the specified line/edge by the angle specified. Usually you use this with the angle finder to match measured angles between lines in your scene.
 
+**Options:**
 
+- Flip Direction: Changes the direction of rotation
+- Angle: How much to rotate (degrees or radians depending on Blender's global angle unit settings...normally you shouldn't need to mess with the unit settings)
 
+## Directional Slide
 
+**Ingredients this tool needs:**
 
+- A line source key
+- Target(s)
 
+**Description:**
 
+Moves the target in the direction and length equal to the supplied source line (it slides/translates targets).
 
+**Options:**
 
+- Flip Direction: Slides in the OPPOSITE direction of the supplied line (end point to start point direction instead of start to end point direction)
+- Set Length Equal to One: Sets the move amount to 1 unit instead of the length of the supplied line (can be used with the multiplier to move an exact amount)
+- Multiplier: Multiplies the move direction (normally 1.0x the distance between source and dest keys), can be used with "Set Length Equal to One" to move an exact amount
 
+## Match Edge Scale
 
+**Description:**
 
+Scales the target so that the source line length is equal to the destination line length. Pins the first point during scaling.
 
+**Options:**
 
+- Numeric Input Mode (Expert Mode): Scales to set the length of the input line EQUAL TO the number specified. Uses only the source key. Useful for setting the size of sub-features of your mesh or scale matching sub-features of objects.
+- Auto Grab Target (Expert Mode): Sets the target to the active object
 
+## Distribute Objects (Extra Tool)
 
+**Description:**
 
+Distributes some objects between a chosen start object and a chosen end object. Useful for arranging objects in a scene.
 
+**Options:**
+
+- Start Offset: Moves the first object away from the starting point (in case you don't want the first object hugging the start point)
+- End Offset: Moves the last object away from the end point (in case you don't want the last object hugging the end point)
+
+## Align Objects (Extra Tool)
+
+**Description:**
+
+A simple operator that aligns multiple objects: it matches the location and orientation of all selected objects to the active object (often the last clicked).
+
+## Calculate and Compose Panel (Helper Panel)
+
+**Description:**
+
+This panel is for measuring things in your scene, and making/modifying alignment keys that you can use in the expert mode tools (by using the copy/paste buttons), like:
+
+- Line/Edge angle measurements
+- Lengths & distances
+- Normal vectors for faces (or for any 3 points)
+- Lets you move axis vectors to new locations (useful if you want to rotate around an axis, but want to shift it from its current location, for instance)
+- And more...
+
+Quantities and alignment keys are auto-copied to the internal clipboard by default, so you can quickly paste angles for axis rotations, or paste keys into expert mode tools by expanding the source/dest key options.
+
+Description: Has two alignment key slots. Grab geometry in each slot and perform calculations, like finding angles, line/plane intersection point, line normals (line cross product), etc. What you load into the slots determines the available calculations...grab an edge (2 points) in each slot and you can find the angle between them...grab a plane and a line to get the plane/line intersection point, etc. Some calculations like line length only work on the item in the first slot.
+
+**Options:**
+
+- Copy to clipboard: On by default. Copies results to the clipboard (numeric results go the the clipboard, alignment key results go to the internal clipboard, which can be pasted into expert mode keys by expanding the key/clicking the little triangle next to the key)
+- Line length: Finds length of supplied line in slot 1
+- Angle of lines: Finds angle between line in slot 1 and slot 2
+- New line from Origin: Generates a new alignment key. Given a line, it makes a new key with that line at the origin. Copies 
+- Get plane normal (normalized): Gets the plane normal, with a length of 1
+- New line from point: Makes a new alignment key from a point, starting at the world origin
+- Distance between points: Gives the distance between points (numeric result)
+- New line at point: Given a point and a line, moves the line so it starts at the point instead of where it was originally located
+- New line from points: Makes a new alignment key by creating a line from the two supplied points
+- Add lines: Makes a new alignment key by vector-adding the two supplied lines
+- Subtract lines: Makes a new alignment key by vector-subtracting line 2 from line 1
+- Intersect line/plane: Gives the intersection point between a line and a plane
+
+## Geometry Manager (Helper Panel)
+
+**Description:**
+
+This panel is for storing/saving alignment keys that can be copied/pasted back and forth into the expert mode source/dest key slots:
+
+- Add/access reference keys (XY, XZ, YZ planes etc.) through the `+Ref.` button
+- Store and save/grab/modify custom alignment keys that you need to keep for later
+
+Description: A list of alignment keys. Add your own point/line/plane keys with the add buttons (right side of the list), or add reference keys with the `+Ref.` button.
+
+**Options:**
+
+- Copy: Copies the highlighted key in the list into the internal clipboard, so you can paste it into an expert mode source/dest alignment key
+- Paste: Pastes from the internal clipboard into the active list item (if there's already a plane in the clipboard, make a new plane and paste into there, for instance)
