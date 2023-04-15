@@ -2,7 +2,7 @@
 
 **THIS DOCUMENT IS BEING UPDATED (WORK IN PROGRESS)**
 
-*For a high level overview of the addon's features, see the [landing page](https://github.com/egtwobits/mesh_mesh_align_plus)*
+*For a high level overview of the addon's features, see the [landing page](https://github.com/egtwobits/mesh_mesh_align_plus). For examples, tutorials and walkthroughs, see the [tutorials page](https://github.com/egtwobits/mesh_mesh_align_plus/wiki/Tutorials-and-Walkthroughs)*
 
 This page has detailed reference material for all of the features and options in the addon.
 
