@@ -45,7 +45,7 @@ Both easy mode and expert mode collect this information in different ways, with 
 
 ## Alignment keys, and why they're special
 
-Alignment keys (also called transformation keys) tell the addon which surfaces (or edges, or other geometry) you want to align. They are always one of these, and they're editable:
+Alignment keys (also called transformation keys) tell the addon which surfaces (or edges, or other geometry) you want to align. They are always one of these (and they're editable):
 
 - Point (1 point)
 - Line (2 points)
@@ -72,15 +72,11 @@ The same is true of all alignment keys in expert mode: they consist of constitue
 
 Let's look at Easy Align Planes, for when you want to align faces or flat surfaces to each other.
 
-Step 1: Select three verts (on any active object) and click "Start Alignment".
+* Step 1: Select three verts (on any active object) and click "Start Alignment".
+  * **Explanation:** *This sets the source alignment key, and sets the target object to the active object (the target is the thing that moves).*
 
-* **Explanation:** This sets the source alignment key, and sets the target object to the active object (the target is the thing that moves).*
-
-GIF
-
-Step 2: Select some other three verts (on any active object) and click "Align to Active"
-
-* **Explanation:** This sets the destination alignment key, and moves the target so that the source key aligns with the destination key.*
+* Step 2: Select some other three verts (on any active object) and click "Align to Active"
+  * **Explanation:** *This sets the destination alignment key, and moves the target so that the source key aligns with the destination key.*
 
 ## Expert Mode Example
 
