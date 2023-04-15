@@ -45,6 +45,8 @@ Both easy mode and expert mode collect this information in different ways, with 
 
 ## Alignment keys, and why they're special
 
+Alignment keys tell the addon which surfaces (or edges, or other geometry) you want to align.
+
 ![geom_keys_editing2](https://user-images.githubusercontent.com/15041801/232249834-622ef82d-b6e8-45a1-951b-d6e7c5af7885.png)
 
 **Pictured:** *Geometry editing and expanded/collapsed alignment keys*
