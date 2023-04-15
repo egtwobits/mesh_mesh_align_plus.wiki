@@ -27,7 +27,9 @@ The addon shows up in the 3D View sidebar (shorcut `N`). There are 10 panels, cl
 
 ## Installation
 
-See the [landing page](https://github.com/egtwobits/mesh_mesh_align_plus).
+Mesh Align Plus should only be installed from the `mesh_mesh_align_plus.zip` files found on the [releases page](https://github.com/egtwobits/mesh_mesh_align_plus/releases), attached to the end of each release announcement (don't zip and download the repo). These zip files are specifically formatted to work with Blender's addon system.
+
+Once you have the right file, use Blender's addon installation feature to load it (`Edit` > `Preferences` > `Addons` > `Install`), and check the checkbox next to the addon name to enable and use it.
 
 # How to use Mesh Align Plus
 
