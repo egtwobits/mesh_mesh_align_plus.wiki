@@ -9,7 +9,7 @@ This page has detailed reference material for all of the features and options in
 ![addon_tab1](https://user-images.githubusercontent.com/15041801/232247156-2aa4b88a-4740-43e3-b327-14aea593f480.png)
 **Pictured:** *Mesh Align Plus tools in the `Align` tab in the 3D View sidebar*
 
-The addon shows up in the 3D View sidebar (shorcut `N`). There are 10 panels, click the links below to go to the section for that tool/panel @@@ LINK THESE @@@:
+The addon shows up in the 3D View sidebar (shorcut `N`). There are 10 panels, click the links below to go to the section for that tool/panel:
 
 - Main align/transform tools:
     - [Align Points](#Align-Points)
