@@ -12,18 +12,18 @@ This page has detailed reference material for all of the features and options in
 The addon shows up in the 3D View sidebar (shorcut `N`). There are 10 panels, click the links below to go to the section for that tool/panel @@@ LINK THESE @@@:
 
 - Main align/transform tools:
-    - Align Points
-    - Align Lines
-    - Align Planes
-    - Axis Rotate
-    - Directional Slide
-    - Match Edge Scale
+    - [Align Points](#Align-Points)
+    - [Align Lines](#Align-Lines)
+    - [Align Planes](#Align-Planes)
+    - [Axis Rotate](#Axis-Rotate)
+    - [Directional Slide](#Directional-Slide)
+    - [Match Edge Scale](#Match-Edge-Scale)
 - Extra tools
-    - Distribute Objects
-    - Align Objects
+    - [Distribute Objects](#Distribute-Objects)
+    - [Align Objects](#Align-Objects)
 - Helper panels
-    - Calculate and Compose
-    - Geometry Manager
+    - [Calculate and Compose](#Calculate-and-Compose)
+    - [Geometry Manager](#Geometry-Manager)
 
 ## Installation
 
