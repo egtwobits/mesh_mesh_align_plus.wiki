@@ -6,9 +6,9 @@ This page holds a series of tutorials and walkthroughs for Mesh Align Plus featu
 
 ![basics](https://user-images.githubusercontent.com/15041801/232251642-3ef4dad9-39b2-456a-97cf-2a892bf808df.gif)
 
-This shows basic examples of:
+This shows basic examples of these tools:
 
 - [align planes](https://github.com/egtwobits/mesh_mesh_align_plus/wiki#align-planes)
 - [align lines](https://github.com/egtwobits/mesh_mesh_align_plus/wiki#align-lines)
-- [align points](https://github.com/egtwobits/mesh_mesh_align_plus/wiki#align-points) tools.
+- [align points](https://github.com/egtwobits/mesh_mesh_align_plus/wiki#align-points)
 
