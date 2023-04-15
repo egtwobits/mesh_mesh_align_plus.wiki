@@ -74,7 +74,7 @@ The same is true of all alignment keys in expert mode: they consist of constitue
 
 Let's look at Easy Align Planes, for when you want to align faces or flat surfaces to each other.
 
-GIF
+![easy_apl_simple2](https://user-images.githubusercontent.com/15041801/232251537-ace16b1a-a10f-473a-a2f8-98be9e2249ff.gif)
 
 * **Step 1**: Select three verts (on any active object) and click "Start Alignment".
   * **Explanation:** This sets the source alignment key, and sets the target object to the active object (the target is the thing that moves).
