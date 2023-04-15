@@ -1,5 +1,3 @@
-# Feature Reference Manual (MAPlus v1.0)
-
 **THIS DOCUMENT IS BEING UPDATED (WORK IN PROGRESS)**
 
 *For a high level overview of the addon's features, see the [landing page](https://github.com/egtwobits/mesh_mesh_align_plus)*
