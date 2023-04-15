@@ -43,7 +43,8 @@ Both easy mode and expert mode collect this information in different ways, with 
 
 ## Alignment keys, and why they're special
 
-![geom_keys_editing](https://user-images.githubusercontent.com/15041801/232249225-10a80faf-61d2-491f-9f09-2abd9eb60f34.png)
+![geom_keys_editing2](https://user-images.githubusercontent.com/15041801/232249834-622ef82d-b6e8-45a1-951b-d6e7c5af7885.png)
+
 **Pictured:** *Geometry editing and expanded/collapsed alignment keys*
 
 Alignment keys (also called transformation keys) are always one of these:
