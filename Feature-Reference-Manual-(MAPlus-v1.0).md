@@ -45,17 +45,15 @@ Both easy mode and expert mode collect this information in different ways, with 
 
 ## Alignment keys, and why they're special
 
-Alignment keys tell the addon which surfaces (or edges, or other geometry) you want to align.
-
-![geom_keys_editing2](https://user-images.githubusercontent.com/15041801/232249834-622ef82d-b6e8-45a1-951b-d6e7c5af7885.png)
-
-**Pictured:** *Geometry editing and expanded/collapsed alignment keys*
-
-Alignment keys (also called transformation keys) are always one of these:
+Alignment keys tell the addon which surfaces (or edges, or other geometry) you want to align. Alignment keys (also called transformation keys) are always one of these (shown below), and they're editable:
 
 - Point (1 point)
 - Line (2 points)
 - Plane (3 points)
+
+![geom_keys_editing2](https://user-images.githubusercontent.com/15041801/232249834-622ef82d-b6e8-45a1-951b-d6e7c5af7885.png)
+
+**Pictured:** *Geometry editing and expanded/collapsed alignment keys*
 
 It's common to use actual verts, edges, or faces as your keys, but it's important to understand that **YOU DO NOT HAVE TO USE ACTUAL MESH GEOMETRY FOR YOUR KEYS!**
 
