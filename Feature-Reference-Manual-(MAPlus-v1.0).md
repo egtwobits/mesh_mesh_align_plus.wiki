@@ -230,7 +230,7 @@ Description: Has two alignment key slots. Grab geometry in each slot and perform
 - New line from points: Makes a new alignment key by creating a line from the two supplied points
 - Add lines: Makes a new alignment key by vector-adding the two supplied lines
 - Subtract lines: Makes a new alignment key by vector-subtracting line 2 from line 1
--Intersect line/plane: Gives the intersection point between a line and a plane
+- Intersect line/plane: Gives the intersection point between a line and a plane
 
 ## Geometry Manager (Helper Panel)
 
