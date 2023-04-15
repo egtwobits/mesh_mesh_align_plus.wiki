@@ -49,7 +49,7 @@ Alignment keys (also called transformation keys) are always one of these:
 - Line (2 points)
 - Plane (3 points)
 
-It's common to use actual verts, edges, or faces as your keys, but it's important to understand that YOU DO NOT HAVE TO USE ACTUAL MESH GEOMETRY FOR YOUR KEYS!
+It's common to use actual verts, edges, or faces as your keys, but it's important to understand that **YOU DO NOT HAVE TO USE ACTUAL MESH GEOMETRY FOR YOUR KEYS!**
 
 A line key is made of two points, and you can grab them many different ways:
 
