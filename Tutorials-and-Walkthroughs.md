@@ -1,4 +1,4 @@
-*For an overview of Mesh Align Plus features, see the [Landing Page](https://github.com/egtwobits/mesh_mesh_align_plus/wiki). For detailed reference material for all options and features, see [the wiki](https://github.com/egtwobits/mesh_mesh_align_plus/wiki)*
+*For an overview of Mesh Align Plus features, see the [landing Page](https://github.com/egtwobits/mesh_mesh_align_plus/wiki). For detailed reference material for all options and features, see [the wiki](https://github.com/egtwobits/mesh_mesh_align_plus/wiki)*
 
 This page holds a series of tutorials and walkthroughs for Mesh Align Plus features.
 
