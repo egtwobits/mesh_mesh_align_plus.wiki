@@ -92,17 +92,17 @@ Biz
 
 ## Align Points
 
-Ingredients this tool needs:
+**Ingredients this tool needs:**
 
 - A point source key
 - A point destination key
 - Target(s)
 
-Description:
+**Description:**
 
 Aligns the target(s) so that the source point location matches the dest point location (it co-locates points).
 
-Options:
+**Options:**
 
 - Flip Direction: Normally, align points moves the source point in the direction of the end point. Checking this option makes the source point move in the OPPOSITE direction of the dest point
 - Set Length Equal to One: Normally, align points moves the source point toward the destination point by an amount equal to the distance between them. Checking this box makes the source point move toward the dest point by 1 unit instead
@@ -110,64 +110,64 @@ Options:
 
 ## Align Lines
 
-Ingredients this tool needs:
+**Ingredients this tool needs:**
 
 - A line source key
 - A line destination key
 - Target(s)
 
-Description:
+**Description:**
 
 Aligns the target(s) so that the source line is "lined up with" or "shares the same line as" the destination line (it makes lines collinear). The starting point of the source line will match locations with the starting point of the destination line.
 
-Options:
+**Options:**
 
 - Flip Direction: Flips the source line so it is aligned to the destination line, pointing the OPPOSITE direction instead of the same direction
 
 ## Align Planes
 
-Ingredients this tool needs:
+**Ingredients this tool needs:**
 
 - A plane source key
 - A plane destination key
 - Target(s)
 
-Description:
+**Description:**
 
 Aligns the target(s) so that the source plane is flat against the destination plane (it makes faces, or flat surfaces, coplanar). The first two points of the source key form a leading edge, which will line up with the leading edge of the destination key (so, the location and rotation of the targets is determined by the first two verts from each key).
 
-Options:
+**Options:**
 
 - Flip Direction: Flips the source plane during alignment, so it is aligned to the destination plane, but pointing the OPPOSITE direction (INWARD instead of OUTWARD)
 
 ## Axis Rotate
 
-Ingredients this tool needs:
+**Ingredients this tool needs:**
 
 - A line source key
 - Target(s)
 
-Description:
+**Description:**
 
 Rotates a target around the specified line/edge by the angle specified. Usually you use this with the angle finder to match measured angles between lines in your scene.
 
-Options:
+**Options:**
 
 - Flip Direction: Changes the direction of rotation
 - Angle: How much to rotate (degrees or radians depending on Blender's global angle unit settings...normally you shouldn't need to mess with the unit settings)
 
 ## Directional Slide
 
-Ingredients this tool needs:
+**Ingredients this tool needs:**
 
 - A line source key
 - Target(s)
 
-Description:
+**Description:**
 
 Moves the target in the direction and length equal to the supplied source line (it slides/translates targets).
 
-Options:
+**Options:**
 
 - Flip Direction: Slides in the OPPOSITE direction of the supplied line (end point to start point direction instead of start to end point direction)
 - Set Length Equal to One: Sets the move amount to 1 unit instead of the length of the supplied line (can be used with the multiplier to move an exact amount)
@@ -175,27 +175,35 @@ Options:
 
 ## Match Edge Scale
 
+**Description:**
+
 Scales the target so that the source line length is equal to the destination line length. Pins the first point during scaling.
 
-Options:
+**Options:**
 
 - Numeric Input Mode (Expert Mode): Scales to set the length of the input line EQUAL TO the number specified. Uses only the source key. Useful for setting the size of sub-features of your mesh or scale matching sub-features of objects.
 - Auto Grab Target (Expert Mode): Sets the target to the active object
 
 ## Distribute Objects (Extra Tool)
 
+**Description:**
+
 Distributes some objects between a chosen start object and a chosen end object. Useful for arranging objects in a scene.
 
-Options:
+**Options:**
 
 - Start Offset: Moves the first object away from the starting point (in case you don't want the first object hugging the start point)
 - End Offset: Moves the last object away from the end point (in case you don't want the last object hugging the end point)
 
 ## Align Objects (Extra Tool)
 
+**Description:**
+
 A simple operator that aligns multiple objects: it matches the location and orientation of all selected objects to the active object (often the last clicked).
 
 ## Calculate and Compose Panel (Helper Panel)
+
+**Description:**
 
 This panel is for measuring things in your scene, and making/modifying alignment keys that you can use in the expert mode tools (by using the copy/paste buttons), like:
 
@@ -209,7 +217,7 @@ Quantities and alignment keys are auto-copied to the internal clipboard by defau
 
 Description: Has two alignment key slots. Grab geometry in each slot and perform calculations, like finding angles, line/plane intersection point, line normals (line cross product), etc. What you load into the slots determines the available calculations...grab an edge (2 points) in each slot and you can find the angle between them...grab a plane and a line to get the plane/line intersection point, etc. Some calculations like line length only work on the item in the first slot.
 
-Options:
+**Options:**
 
 - Copy to clipboard: On by default. Copies results to the clipboard (numeric results go the the clipboard, alignment key results go to the internal clipboard, which can be pasted into expert mode keys by expanding the key/clicking the little triangle next to the key)
 - Line length: Finds length of supplied line in slot 1
@@ -226,6 +234,8 @@ Options:
 
 ## Geometry Manager (Helper Panel)
 
+**Description:**
+
 This panel is for storing/saving alignment keys that can be copied/pasted back and forth into the expert mode source/dest key slots:
 
 - Add/access reference keys (XY, XZ, YZ planes etc.) through the "+Ref." button
@@ -233,7 +243,7 @@ This panel is for storing/saving alignment keys that can be copied/pasted back a
 
 Description: A list of alignment keys. Add your own point/line/plane keys with the add buttons (right side of the list), or add reference keys with the "+Ref." button.
 
-Options:
+**Options:**
 
 - Copy: Copies the highlighted key in the list into the internal clipboard, so you can paste it into an expert mode source/dest alignment key
 - Paste: Pastes from the internal clipboard into the active list item (if there's already a plane in the clipboard, make a new plane and paste into there, for instance)
