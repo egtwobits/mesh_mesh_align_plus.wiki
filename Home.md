@@ -84,7 +84,7 @@ Let's look at Easy Align Planes, for when you want to align faces or flat surfac
 
 ## Expert Mode Example
 
-![expert_aln1](https://user-images.githubusercontent.com/15041801/232312856-2f1425a7-f99b-42eb-bf28-efe1529277a6.gif)
+![expert_aln3](https://user-images.githubusercontent.com/15041801/232319575-2f5b9871-d9ff-46e1-bece-9d3f8434b4eb.gif)
 
 Foo
 
