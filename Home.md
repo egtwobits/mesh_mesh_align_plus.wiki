@@ -73,15 +73,15 @@ The same is true of all alignment keys in expert mode: they consist of constitue
 - **Point editing (available on sub-points for all alignment keys types)**
   - **Grab Cursor:** Grabs the 3D Cursor coordinates
   - **Grab Average:** Grabs the average position coordinates of all selected verts on the active object
-  - **Grab Local Coords:** (Rarely needed) Grabs local vertex coords (coords in object-local space)
+  - **Local Grab Coords:** (Rarely needed) Grabs local vertex coords (coords in object-local space)
   - **Grab Vertex Coords:** Grabs vertex coordinates
 - **Line editing**
   - **Grab All:** Grabs all points (both the line start and line end) from selected verts, ordered by first-selected
-  - **Grab All (local):** (Rarely needed) Grabs local vertex coords for all points (both the line start and line end) from selected verts, ordered by first-selected
+  - **Local Grab All:** (Rarely needed) Grabs local vertex coords for all points (both the line start and line end) from selected verts, ordered by first-selected
   - **Grab Normal:** Grabs all points (both the line start and line end) from the selected face normal
 - **Plane editing**
   - **Grab All:** Grabs all points (Point A, Point B, Point C) from selected verts, ordered by first-selected
-  - **Grab All (local):** (Rarely needed) Grabs local vertex coords for all points (Point A, Point B, Point C) from selected verts, ordered by first-selected
+  - **Local Grab All:** (Rarely needed) Grabs local vertex coords for all points (Point A, Point B, Point C) from selected verts, ordered by first-selected
 
 ## Easy Mode Example
 
