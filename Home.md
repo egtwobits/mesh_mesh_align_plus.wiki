@@ -262,7 +262,7 @@ This panel is for storing/saving alignment keys that can be copied/pasted back a
 - Add/access reference keys (XY, XZ, YZ planes etc.) through the `+Ref.` button
 - Store and save/grab/modify custom alignment keys that you need to keep for later
 
-Description: A list of alignment keys. Add your own point/line/plane keys with the add buttons (right side of the list), or add reference keys with the `+Ref.` button.
+Displays a list of stored alignment keys. Add your own point/line/plane keys with the add buttons (right side of the list), or add reference keys with the `+Ref.` button.
 
 **Options:**
 
