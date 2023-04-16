@@ -106,9 +106,9 @@ Aligns the target(s) so that the source point location matches the dest point lo
 
 **Options:**
 
-- Flip Direction: Normally, align points moves the source point in the direction of the end point. Checking this option makes the source point move in the OPPOSITE direction of the dest point
-- Set Length Equal to One: Normally, align points moves the source point toward the destination point by an amount equal to the distance between them. Checking this box makes the source point move toward the dest point by 1 unit instead
-- Multiplier: Multiplies the move direction (normally 1.0x the distance between source and dest keys)
+- **Flip Direction:** Normally, align points moves the source point in the direction of the end point. Checking this option makes the source point move in the OPPOSITE direction of the dest point
+- **Set Length Equal to One:** Normally, align points moves the source point toward the destination point by an amount equal to the distance between them. Checking this box makes the source point move toward the dest point by 1 unit instead
+- **Multiplier:** Multiplies the move direction (normally 1.0x the distance between source and dest keys)
 
 ## Align Lines
 
@@ -124,7 +124,7 @@ Aligns the target(s) so that the source line is "lined up with" or "shares the s
 
 **Options:**
 
-- Flip Direction: Flips the source line so it is aligned to the destination line, pointing the OPPOSITE direction instead of the same direction
+- **Flip Direction:** Flips the source line so it is aligned to the destination line, pointing the OPPOSITE direction instead of the same direction
 
 ## Align Planes
 
@@ -140,7 +140,7 @@ Aligns the target(s) so that the source plane is flat against the destination pl
 
 **Options:**
 
-- Flip Direction: Flips the source plane during alignment, so it is aligned to the destination plane, but pointing the OPPOSITE direction (INWARD instead of OUTWARD)
+- **Flip Direction:** Flips the source plane during alignment, so it is aligned to the destination plane, but pointing the OPPOSITE direction (INWARD instead of OUTWARD)
 
 ## Axis Rotate
 
@@ -155,8 +155,8 @@ Rotates a target around the specified line/edge by the angle specified. Usually 
 
 **Options:**
 
-- Flip Direction: Changes the direction of rotation
-- Angle: How much to rotate (degrees or radians depending on Blender's global angle unit settings...normally you shouldn't need to mess with the unit settings)
+- **Flip Direction:** Changes the direction of rotation
+- **Angle:** How much to rotate (degrees or radians depending on Blender's global angle unit settings...normally you shouldn't need to mess with the unit settings)
 
 ## Directional Slide
 
@@ -171,9 +171,9 @@ Moves the target in the direction and length equal to the supplied source line (
 
 **Options:**
 
-- Flip Direction: Slides in the OPPOSITE direction of the supplied line (end point to start point direction instead of start to end point direction)
-- Set Length Equal to One: Sets the move amount to 1 unit instead of the length of the supplied line (can be used with the multiplier to move an exact amount)
-- Multiplier: Multiplies the move direction (normally 1.0x the distance between source and dest keys), can be used with "Set Length Equal to One" to move an exact amount
+- **Flip Direction:** Slides in the OPPOSITE direction of the supplied line (end point to start point direction instead of start to end point direction)
+- **Set Length Equal to One:** Sets the move amount to 1 unit instead of the length of the supplied line (can be used with the multiplier to move an exact amount)
+- **Multiplier:** Multiplies the move direction (normally 1.0x the distance between source and dest keys), can be used with "Set Length Equal to One" to move an exact amount
 
 ## Match Edge Scale
 
@@ -183,8 +183,8 @@ Scales the target so that the source line length is equal to the destination lin
 
 **Options:**
 
-- Numeric Input Mode (Expert Mode): Scales to set the length of the input line EQUAL TO the number specified. Uses only the source key. Useful for setting the size of sub-features of your mesh or scale matching sub-features of objects.
-- Auto Grab Target (Expert Mode): Sets the target to the active object
+- **Numeric Input Mode (Expert Mode):** Scales to set the length of the input line EQUAL TO the number specified. Uses only the source key. Useful for setting the size of sub-features of your mesh or scale matching sub-features of objects.
+- **Auto Grab Target (Expert Mode):** Sets the target to the active object
 
 ## Distribute Objects (Extra Tool)
 
@@ -194,8 +194,8 @@ Distributes some objects between a chosen start object and a chosen end object. 
 
 **Options:**
 
-- Start Offset: Moves the first object away from the starting point (in case you don't want the first object hugging the start point)
-- End Offset: Moves the last object away from the end point (in case you don't want the last object hugging the end point)
+- **Start Offset:** Moves the first object away from the starting point (in case you don't want the first object hugging the start point)
+- **End Offset:** Moves the last object away from the end point (in case you don't want the last object hugging the end point)
 
 ## Align Objects (Extra Tool)
 
@@ -217,22 +217,22 @@ This panel is for measuring things in your scene, and making/modifying alignment
 
 Quantities and alignment keys are auto-copied to the internal clipboard by default, so you can quickly paste angles for axis rotations, or paste keys into expert mode tools by expanding the source/dest key options.
 
-Description: Has two alignment key slots. Grab geometry in each slot and perform calculations, like finding angles, line/plane intersection point, line normals (line cross product), etc. What you load into the slots determines the available calculations...grab an edge (2 points) in each slot and you can find the angle between them...grab a plane and a line to get the plane/line intersection point, etc. Some calculations like line length only work on the item in the first slot.
+This panel has two alignment key slots. Grab geometry in each slot and perform calculations, like finding angles, line/plane intersection point, line normals (line cross product), etc. What you load into the slots determines the available calculations...grab an edge (2 points) in each slot and you can find the angle between them...grab a plane and a line to get the plane/line intersection point, etc. Some calculations like line length only work on the item in the first slot.
 
 **Options:**
 
-- Copy to clipboard: On by default. Copies results to the clipboard (numeric results go the the clipboard, alignment key results go to the internal clipboard, which can be pasted into expert mode keys by expanding the key/clicking the little triangle next to the key)
-- Line length: Finds length of supplied line in slot 1
-- Angle of lines: Finds angle between line in slot 1 and slot 2
-- New line from Origin: Generates a new alignment key. Given a line, it makes a new key with that line at the origin. Copies 
-- Get plane normal (normalized): Gets the plane normal, with a length of 1
-- New line from point: Makes a new alignment key from a point, starting at the world origin
-- Distance between points: Gives the distance between points (numeric result)
-- New line at point: Given a point and a line, moves the line so it starts at the point instead of where it was originally located
-- New line from points: Makes a new alignment key by creating a line from the two supplied points
-- Add lines: Makes a new alignment key by vector-adding the two supplied lines
-- Subtract lines: Makes a new alignment key by vector-subtracting line 2 from line 1
-- Intersect line/plane: Gives the intersection point between a line and a plane
+- **Copy to clipboard:** On by default. Copies results to the clipboard (numeric results go the the clipboard, alignment key results go to the internal clipboard, which can be pasted into expert mode keys by expanding the key/clicking the little triangle next to the key)
+- **Line length:** Finds length of supplied line in slot 1
+- **Angle of lines:** Finds angle between line in slot 1 and slot 2
+- **New line from Origin:** Generates a new alignment key. Given a line, it makes a new key with that line at the origin. Copies 
+- **Get plane normal (normalized):** Gets the plane normal, with a length of 1
+- **New line from point:** Makes a new alignment key from a point, starting at the world origin
+- **Distance between points:** Gives the distance between points (numeric result)
+- **New line at point:** Given a point and a line, moves the line so it starts at the point instead of where it was originally located
+- **New line from points:** Makes a new alignment key by creating a line from the two supplied points
+- **Add lines:** Makes a new alignment key by vector-adding the two supplied lines
+- **Subtract lines:** Makes a new alignment key by vector-subtracting line 2 from line 1
+- **Intersect line/plane:** Gives the intersection point between a line and a plane
 
 ## Geometry Manager (Helper Panel)
 
@@ -247,5 +247,5 @@ Description: A list of alignment keys. Add your own point/line/plane keys with t
 
 **Options:**
 
-- Copy: Copies the highlighted key in the list into the internal clipboard, so you can paste it into an expert mode source/dest alignment key
-- Paste: Pastes from the internal clipboard into the active list item (if there's already a plane in the clipboard, make a new plane and paste into there, for instance)
+- **Copy:** Copies the highlighted key in the list into the internal clipboard, so you can paste it into an expert mode source/dest alignment key
+- **Paste:** Pastes from the internal clipboard into the active list item (if there's already a plane in the clipboard, make a new plane and paste into there, for instance)
