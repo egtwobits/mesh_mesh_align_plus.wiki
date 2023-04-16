@@ -68,7 +68,7 @@ A line key is made of two points, and you can grab them many different ways:
 
 The same is true of all alignment keys in expert mode: they consist of constituent points that you can set independently in whatever way you choose. Just hit the triangle next to the key to expand it and set/grab its points all together, or one-by-one.
 
-**Geometry Editing Options:**
+## Geometry Editing Options
 
 - **Point editing (available on sub-points for all alignment keys types)**
   - **Grab Cursor:** Grabs the 3D Cursor coordinates
