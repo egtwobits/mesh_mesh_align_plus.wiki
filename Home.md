@@ -89,11 +89,11 @@ This expert mode example, for align lines, centers the axis of a cone onto the m
 ![expert_aln3](https://user-images.githubusercontent.com/15041801/232319575-2f5b9871-d9ff-46e1-bece-9d3f8434b4eb.gif)
 
 * **Step 1a**: Expand the source key, to manually set the line start and line end
-  * **Step 1b**: Set the source key line start, by selecting all the verts of the cone's base, and hitting the grab average location (on line start)
-  * **Step 1c**: Set the source key line end, by selecting the tip of the cone, and hitting the grab vertex coords (on line end)
+  * **Step 1b**: Set the source key line start, by selecting all the verts of the cone's base, and hitting the `Grab Average Location` button (on line start)
+  * **Step 1c**: Set the source key line end, by selecting the tip of the cone, and hitting the `Grab Vertex Coords` button (on line end)
 * **Step 2a**: Expand the destination key, to manually set the line start and line end
-  * **Step 2b**: Set the dest key line start, by selecting the two bottom wedge verts, and hitting the grab average location (on line start)
-  * **Step 2c**: Set the dest key line end, by selecting the two top wedge verts, and hitting the grab average location (on line end)
+  * **Step 2b**: Set the dest key line start, by selecting the two bottom wedge verts, and hitting the `Grab Average Location` button (on line start)
+  * **Step 2c**: Set the dest key line end, by selecting the two top wedge verts, and hitting the `Grab Average Location` button (on line end)
 * **Step 3**: Select the cone as the target, and hit `Apply to: Object`
 
 # Tools
