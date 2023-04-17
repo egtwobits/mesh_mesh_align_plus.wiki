@@ -35,7 +35,7 @@ Once you have the right file, use Blender's addon installation feature to load i
 
 # How to use Mesh Align Plus
 
-*If you need a quickstart, jump to the [Easy Mode](#Easy-Mode-Example) and [Expert Mode](#Expert-Mode-Example) examples below.*
+*If you need a quickstart, jump to the [Easy Mode](#Easy-Mode-Example) and [Expert Mode Examples](#Expert-Mode-Example) below.*
 
 This section explains how the tools work, how they're designed, and how they're meant to be used.
 
