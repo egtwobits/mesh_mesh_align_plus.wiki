@@ -113,6 +113,8 @@ This expert mode example, for align lines, centers the axis of a cone onto the m
 
 ## Align Points
 
+![tool_apt1](https://user-images.githubusercontent.com/15041801/232355342-a2ce014e-b044-457a-94b0-100f8db9e6d2.gif)
+
 **Ingredients this tool needs:**
 
 - A point source key
@@ -130,6 +132,8 @@ Aligns the target(s) so that the source point location matches the dest point lo
 - **Multiplier:** Multiplies the move direction (normally 1.0x the distance between source and dest keys)
 
 ## Align Lines
+
+![tool_aln1](https://user-images.githubusercontent.com/15041801/232355349-a73c4205-3a3e-4dd4-9537-ef8e6e594143.gif)
 
 **Ingredients this tool needs:**
 
