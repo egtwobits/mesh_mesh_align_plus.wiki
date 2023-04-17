@@ -151,6 +151,8 @@ Aligns the target(s) so that the source line is "lined up with" or "shares the s
 
 ## Align Planes
 
+![tool_apl1](https://user-images.githubusercontent.com/15041801/232355711-61824096-13e0-482e-9aab-bff04a96a6dd.gif)
+
 **Ingredients this tool needs:**
 
 - A plane source key
