@@ -51,7 +51,7 @@ Both easy mode and expert mode collect this information in different ways, with 
 
 ## Alignment keys, and why they're special
 
-Alignment keys (also called transformation keys) tell the addon which surfaces (or edges, or other geometry) you want to align. They are always one of these (and they're editable):
+Alignment keys (also called transformation keys) tell the addon which surfaces (or edges, or other geometry) you want to align. They are always one of these (and they're editable in expert mode):
 
 - Point (1 point)
 - Line (2 points)
