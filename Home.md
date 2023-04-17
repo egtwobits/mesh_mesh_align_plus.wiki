@@ -240,6 +240,8 @@ A simple operator that aligns multiple objects: it matches the location and orie
 
 ## Calculate and Compose Panel (Helper Panel)
 
+![tool_calccomp1](https://user-images.githubusercontent.com/15041801/232477523-507be713-619a-482b-99ff-d55a71706455.gif)
+
 **Description:**
 
 This panel is for measuring things in your scene, and making/modifying alignment keys that you can use in the expert mode tools (by using the copy/paste buttons), like:
@@ -270,6 +272,8 @@ This panel has two alignment key slots. Grab geometry in each slot and perform c
 - **Intersect line/plane:** Gives the intersection point between a line and a plane
 
 ## Geometry Manager (Helper Panel)
+
+![tool_geom_mgr1](https://user-images.githubusercontent.com/15041801/232477577-b8056ea0-d3ad-45bf-8f81-e72c756c7dc7.gif)
 
 **Description:**
 
