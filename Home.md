@@ -35,6 +35,10 @@ Once you have the right file, use Blender's addon installation feature to load i
 
 # How to use Mesh Align Plus
 
+*If you need a quickstart, jump to the easy mode and expert mode examples below.*
+
+This section explains how the tools work, how they're designed, and how they're meant to be used.
+
 ## Ingredients that all tools need
 
 As noted on the [landing page](https://github.com/egtwobits/mesh_mesh_align_plus), all main tools need the same basic information to work:
