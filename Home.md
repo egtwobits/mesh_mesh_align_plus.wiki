@@ -187,6 +187,8 @@ Rotates a target around the specified line/edge by the angle specified. Usually 
 
 ## Directional Slide
 
+![tool_ds1](https://user-images.githubusercontent.com/15041801/232470763-d2c69959-565f-4904-b6d1-94f705991a0f.gif)
+
 **Ingredients this tool needs:**
 
 - A line source key
@@ -203,6 +205,8 @@ Moves the target in the direction and length equal to the supplied source line (
 - **Multiplier:** Multiplies the move direction (normally 1.0x the distance between source and dest keys), can be used with "Set Length Equal to One" to move an exact amount
 
 ## Match Edge Scale
+
+![tool_sme1](https://user-images.githubusercontent.com/15041801/232470797-f10e2985-061f-4672-a355-3c696ab25bd6.gif)
 
 **Description:**
 
