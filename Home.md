@@ -219,6 +219,8 @@ Scales the target so that the source line length is equal to the destination lin
 
 ## Distribute Objects (Extra Tool)
 
+![tool_dobjects1](https://user-images.githubusercontent.com/15041801/232473019-2e93daa7-7b43-40f1-84ab-5c5f305e0e79.gif)
+
 **Description:**
 
 Distributes some objects between a chosen start object and a chosen end object. Useful for arranging objects in a scene.
@@ -229,6 +231,8 @@ Distributes some objects between a chosen start object and a chosen end object. 
 - **End Offset:** Moves the last object away from the end point (in case you don't want the last object hugging the end point)
 
 ## Align Objects (Extra Tool)
+
+![tool_aobjects1](https://user-images.githubusercontent.com/15041801/232473043-6cd86425-6a62-47d0-b238-0d4160f1b40b.gif)
 
 **Description:**
 
