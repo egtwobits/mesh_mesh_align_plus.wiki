@@ -53,7 +53,7 @@ Alignment keys (also called transformation keys) tell the addon which surfaces (
 - Line (2 points)
 - Plane (3 points)
 
-![geom_keys_editing2](https://user-images.githubusercontent.com/15041801/232249834-622ef82d-b6e8-45a1-951b-d6e7c5af7885.png)
+![geom_keys_editing3](https://user-images.githubusercontent.com/15041801/232601262-4e21281d-11b1-4a6b-8ec7-a117df9a1ae3.png)
 
 **Pictured:** *Geometry editing and expanded/collapsed alignment keys*
 
