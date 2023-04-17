@@ -59,7 +59,7 @@ Alignment keys (also called transformation keys) tell the addon which surfaces (
 
 ![geom_keys_editing3](https://user-images.githubusercontent.com/15041801/232601262-4e21281d-11b1-4a6b-8ec7-a117df9a1ae3.png)
 
-**Pictured:** *Geometry editing and expanded/collapsed alignment keys*
+**Pictured:** *Geometry editing and expanded/collapsed alignment keys in expert mode*
 
 It's common to use actual verts, edges, or faces as your keys, but it's important to understand that **YOU DO NOT HAVE TO USE ACTUAL MESH GEOMETRY FOR YOUR KEYS!**
 
