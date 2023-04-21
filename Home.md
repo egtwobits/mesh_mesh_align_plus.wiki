@@ -72,6 +72,10 @@ A line key is made of two points, and you can grab them many different ways:
 
 The same is true of all alignment keys in expert mode: they consist of constituent points that you can set independently in whatever way you choose. Just hit the triangle next to the key to expand it and set/grab its points all together, or one-by-one.
 
+### Grabbing Alignment Keys
+
+*Warning: Using grab-all while multi-object-editing (grabbing a flat surface from points on 3 different objects, for instance) may result in unexpected behavior. Vert selection order is respected while grabbing, unless the points come from multiple meshes, in which case the active object goes first, then other selected objects.*
+
 ### Geometry Editing Options
 
 - **Point editing (available on sub-points for all alignment keys types)**
