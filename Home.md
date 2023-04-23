@@ -51,7 +51,7 @@ Both easy mode and expert mode collect this information in different ways, with 
 
 ## Alignment keys, and why they're special
 
-Alignment keys (also called transformation keys) tell the addon which surfaces (or edges, or other geometry) you want to align. They are always one of these (and they're editable in expert mode):
+When you want to rotate around an edge, for example, you need to tell the addon which edge to use. Similarly, when you're aligning flat surfaces, you need to specify which surfaces to align. Alignment keys (also called transformation keys) tell the addon which surfaces (or edges, or other geometry) you want to align. They are always one of these (and they're editable in expert mode):
 
 - Point (1 point)
 - Line (2 points)
@@ -74,7 +74,17 @@ The same is true of all alignment keys in expert mode: they consist of constitue
 
 ### Grabbing Alignment Keys
 
-*Warning: Using grab-all while multi-object-editing (grabbing a flat surface from points on 3 different objects, for instance) may result in unexpected behavior. Vert selection order is respected while grabbing, unless the points come from multiple meshes, in which case the active object goes first, then other selected objects.*
+Typically you can just select a few verts and use grab-all to set your alignment keys in one step. Easy mode automatically uses grab-all, as do the `Grab Source` and `Grab Destination` buttons in expert mode: This sets all the points in your key at once (2 verts for the start and end of a line, 3 for a plane, etc).
+
+This example demonstrates how fast grab-all is in Easy Axis Rotate, by showing multiple rapid rotations around different edge keys:
+
+![tool_axr1](https://user-images.githubusercontent.com/15041801/232468041-cdeda0aa-bebd-4572-8c68-46a4c539649d.gif)
+
+Grab all is quick, easy and convenient, so it will likely serve your needs most of the time. It also works in multi-edit mode, with some limitations: *Note that using grab-all while multi-object-editing (grabbing a flat surface from points on 3 different objects, for instance) may result in unexpected behavior. Vert selection order is respected while grabbing, unless the points come from multiple meshes, in which case the active object goes first, then other selected objects.*
+
+But when your alignments are complicated, it's better to use expert mode: You can control the vert order, and pick from multiple meshes, or from non-vert sources (like average point position, face normals, etc).
+
+GIF
 
 #### Geometry Editing Options
 
