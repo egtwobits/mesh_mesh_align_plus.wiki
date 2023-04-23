@@ -80,7 +80,7 @@ This example demonstrates how fast grab-all is in Easy Axis Rotate, by showing m
 
 ![tool_axr1](https://user-images.githubusercontent.com/15041801/232468041-cdeda0aa-bebd-4572-8c68-46a4c539649d.gif)
 
-Grab all is quick, easy and convenient, so it will likely serve your needs most of the time. It also works in multi-edit mode, with some limitations: *Note that using grab-all while multi-object-editing (grabbing a flat surface from points on 3 different objects, for instance) may result in unexpected behavior. Vert selection order is respected while grabbing, unless the points come from multiple meshes, in which case the active object goes first, then other selected objects.*
+Grab all is quick, easy and convenient, so it will likely serve your needs most of the time. It also works in multi-edit mode, with some limitations: *Note that using grab-all while multi-object-editing (defining a flat/planar surface from points on 3 different objects, for instance) may result in unexpected behavior. Vert selection order is respected while grabbing, unless the points come from multiple meshes, in which case the active object goes first, then other selected objects (just use expert mode for that).*
 
 But when your alignments are complicated, it's better to use expert mode: You can control the vert order, and pick from multiple meshes, or from non-vert sources (like average point position, face normals, etc), as shown below (this example is from the expert mode section further down):
 
