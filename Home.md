@@ -57,6 +57,8 @@ When you want to rotate around an edge, for example, you need to tell the addon 
 - Line (2 points)
 - Plane (3 points)
 
+Typically, picking a key is as simple as selecting a few verts, and hitting a "Grab All" button to set all the key verts at once, like `Grab Source` in expert mode (easy mode does this automatically when you hit `Start Alignment`).
+
 ![geom_keys_editing3](https://user-images.githubusercontent.com/15041801/232601262-4e21281d-11b1-4a6b-8ec7-a117df9a1ae3.png)
 
 **Pictured:** *Geometry editing and expanded/collapsed alignment keys in expert mode*
@@ -74,7 +76,7 @@ The same is true of all alignment keys in expert mode: they consist of constitue
 
 ### Grabbing Alignment Keys
 
-Typically you can just select a few verts and use grab-all to set your alignment keys in one step. Easy mode automatically uses grab-all, as do the `Grab Source` and `Grab Destination` buttons in expert mode: This sets all the points in your key at once (2 verts for the start and end of a line, 3 for a plane, etc).
+As noted above, you can typically just select a few verts and use grab-all to set your alignment keys in one step. Easy mode automatically uses grab-all, as do the `Grab Source` and `Grab Destination` buttons in expert mode: This sets all the points in your key at once (2 verts for the start and end of a line, 3 for a plane, etc).
 
 This example demonstrates how fast grab-all is in Easy Axis Rotate, by showing multiple rapid rotations around different edge keys:
 
