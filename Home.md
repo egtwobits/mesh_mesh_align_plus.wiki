@@ -76,6 +76,8 @@ The same is true of all alignment keys in expert mode: they consist of constitue
 
 ### Grabbing Alignment Keys
 
+![grab_point_coords3](https://user-images.githubusercontent.com/15041801/234439141-298dbe0b-01d1-4797-9ae1-b9c0ff076f5a.png)
+
 As noted above, you can typically just select a few verts and use grab-all to set your alignment keys in one step. Easy mode automatically uses grab-all, as do the `Grab Source` and `Grab Destination` buttons in expert mode: This sets all the points in your key at once (2 verts for the start and end of a line, 3 for a plane, etc).
 
 This example demonstrates how fast grab-all is in Easy Axis Rotate, by showing multiple rapid rotations around different edge keys:
