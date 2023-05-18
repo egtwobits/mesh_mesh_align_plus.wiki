@@ -1,4 +1,4 @@
-# Mesh Align Plus v1.0
+# Mesh Align Plus v1.0 (NOT RELEASED YET)
 
 **THIS DOCUMENT IS BEING UPDATED (WORK IN PROGRESS)**
 
