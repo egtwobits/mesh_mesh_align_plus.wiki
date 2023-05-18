@@ -6,7 +6,7 @@
 
 Welcome to the Mesh Align Plus wiki, a comprehensive reference manual for all of the features and options in the addon.
 
-# An Overview
+# High Level Summary
 
 Mesh Align plus provides precision alignment/transformation tools, both inside of meshes (while modeling), and between objects.
 
