@@ -287,6 +287,9 @@ This panel has two alignment key slots. Grab geometry in each slot and perform c
 - **Copy to clipboard:** On by default. Copies results to the clipboard (numeric results go the the clipboard, alignment key results go to the internal clipboard, which can be pasted into expert mode keys by expanding the key/clicking the little triangle next to the key)
 - **Line length:** Finds length of supplied line in slot 1
 - **Angle of lines:** Finds angle between line in slot 1 and slot 2
+- **Nearest Point/Line:** Makes a new Point key that is the closest point to a given point on a supplied line
+- **Intersect Plane/Plane:** Makes a new Line key that is the intersection of two given planes
+- **Nearest Line/Line:** Makes a new Point key that is the closest point on two supplied lines
 - **New line from Origin:** Generates a new alignment key. Given a line, it makes a new key with that line at the origin. Copies 
 - **Get plane normal (normalized):** Gets the plane normal, with a length of 1
 - **New line from point:** Makes a new alignment key from a point, starting at the world origin
