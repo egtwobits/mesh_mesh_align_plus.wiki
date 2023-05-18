@@ -266,7 +266,7 @@ A simple operator that aligns multiple objects: it matches the location and orie
 
 ## Calculate and Compose Panel (Helper Panel)
 
-![tool_calccomp3](https://github.com/egtwobits/mesh_mesh_align_plus/assets/15041801/f482b18f-aa5c-4718-bf9a-7b261a103886)
+![tool_calccomp4](https://github.com/egtwobits/mesh_mesh_align_plus/assets/15041801/3078ece4-dd44-459b-8782-f6e56b6ba09c)
 
 **Description:**
 
