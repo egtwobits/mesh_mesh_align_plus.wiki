@@ -147,7 +147,7 @@ For instance, when rotating around an axis inside of a mesh, MAPlus needs to kno
 
 When you're aligning flat surfaces inside a mesh, MAPlus needs to know the source key (what surface is going to move), the destination key (which surface should we align TOWARD), and the verts you want to move (the target in this case, again, is the selected verts).
 
-Here's a demo clip showing how to do some sample alignments inside of a mesh:
+Here's a demo clip showing how to do some sample alignments inside of a mesh, using expert mode:
 
 ![meshops_demo3](https://github.com/egtwobits/mesh_mesh_align_plus/assets/15041801/82985eb8-0389-427f-8bad-70a38d30a541)
 
