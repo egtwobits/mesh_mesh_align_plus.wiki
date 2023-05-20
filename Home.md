@@ -145,9 +145,9 @@ All main Mesh Align Plus tools work inside of a mesh while you're modeling, on m
 
 For instance, when rotating around an axis inside of a mesh, MAPlus needs to know what the axis is (the source key), and which verts you want to move (the target, in this case, is the selected vertices). In expert mode, the workflow will look similar to:
 
-- Select 2 verts and hit "Grab Source"
-- Enter an Angle in the "Angle" field (or use the angle finder tool to measure existing angles)
-- Select the mesh piece you want to move (in other words, select the verts you want to move), and hit "Apply to: Mesh Piece"
+- Select 2 verts and hit `Grab Source`
+- Enter an Angle in the `Angle` field (or use the angle finder tools to measure existing angles)
+- Select the mesh piece you want to move (in other words, select the verts you want to move), and hit `Apply to: Mesh Piece`
 
 Another example: When you're aligning flat surfaces inside a mesh, MAPlus needs to know the source key (what surface is going to move), the destination key (which surface should we align TOWARD), and the verts you want to move (the target in this case, again, is the selected verts).
 
