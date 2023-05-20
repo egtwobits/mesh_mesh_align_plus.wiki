@@ -145,7 +145,7 @@ All main Mesh Align Plus tools work inside of a mesh while you're modeling, on m
 
 For instance, when rotating around an axis inside of a mesh, MAPlus needs to know what the axis is (the source key), and which verts you want to move (the target, in this case, is the selected vertices).
 
-When you're aligning flat surfaces inside a mesh, MAPlus needs to know the source key (what surface is going to move), the destination key (which surface should we align TOWARD), and the verts you want to move (the target in this case, again, is the selected verts).
+Another example: When you're aligning flat surfaces inside a mesh, MAPlus needs to know the source key (what surface is going to move), the destination key (which surface should we align TOWARD), and the verts you want to move (the target in this case, again, is the selected verts).
 
 Here's a demo clip showing how to do some sample alignments inside of a mesh, using expert mode:
 
