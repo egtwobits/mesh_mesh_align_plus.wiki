@@ -135,6 +135,22 @@ This expert mode example, for align lines, centers the axis of a cone onto the m
   * **Step 2c**: Set the dest key line end, by selecting the two top wedge verts, and hitting the `Grab Average Location` button (on line end)
 * **Step 3**: Select the cone as the target, and hit `Apply to: Object`
 
+## Working Inside a Mesh (Intra-Mesh/Mesh-Piece Alignments)
+
+All main Mesh Align Plus tools work inside of a mesh while you're modeling, on mesh pieces/fragments. The workflow for intra-mesh alignment is similar to the workflow for objects, and the same basic information is collected in both cases:
+
+- A source alignment key
+- Maybe a destination alignment key *(for when one thing is being aligned TO something else)*
+- A target(s)
+
+For instance, when rotating around an axis inside of a mesh, MAPlus needs to know what the axis is (the source key), and which verts you want to move (the target, in this case, is the selected vertices).
+
+When you're aligning flat surfaces inside a mesh, MAPlus needs to know the source key (what surface is going to move), the destination key (which surface should we align TOWARD), and the verts you want to move (the target in this case, again, is the selected verts).
+
+Here's a demo clip showing how to do some sample alignments inside of a mesh:
+
+![meshops_demo3](https://github.com/egtwobits/mesh_mesh_align_plus/assets/15041801/82985eb8-0389-427f-8bad-70a38d30a541)
+
 # Tools
 
 ## Align Points
