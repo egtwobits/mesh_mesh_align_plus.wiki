@@ -1,6 +1,4 @@
-# Mesh Align Plus v1.0 (NOT RELEASED YET)
-
-**THIS DOCUMENT IS BEING UPDATED (WORK IN PROGRESS)**
+# Mesh Align Plus v1.0
 
 *For a high level overview of the addon's features, see [landing page](https://github.com/egtwobits/mesh_mesh_align_plus). For examples/tutorials/walkthroughs, see [tutorials page](https://github.com/egtwobits/mesh_mesh_align_plus/wiki/Tutorials-and-Walkthroughs)*
 
